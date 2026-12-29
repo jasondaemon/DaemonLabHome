@@ -14,6 +14,8 @@ The floor plan turns brief status reports into movement. Desks show the latest a
 
 [Look at repository activity →](dev.md)
 
+**Source code** · [Floor plan](../web/classic.js#L77) · [Desk status](../backend/office.py#L72)
+
 ---
 
 [← Development](dev.md) · [All screens](../README.md#walk-through-the-dashboard) · [Scheduled tasks →](tasks.md)

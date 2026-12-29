@@ -14,6 +14,8 @@ A fast link can coexist with a DNS failure. The portal keeps the two checks sepa
 
 [Compare public monitor status →](overview.md)
 
+**Source code** · [WAN chart](../web/telemetry.js#L1445) · [Probe history](../collectors/connectivity.py#L56)
+
 ---
 
 [← Security](security.md) · [All screens](../README.md#walk-through-the-dashboard) · [Operations →](operations.md)

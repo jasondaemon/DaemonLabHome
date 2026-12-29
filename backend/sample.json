@@ -1,0 +1,8334 @@
+{
+  "at": 1792188622,
+  "sample": {
+    "visitors": {
+      "limits": [
+        {
+          "at": 1792188622,
+          "used": 32,
+          "minutes": 300,
+          "reset": 1792194022
+        }
+      ],
+      "budget": {
+        "period": "2026-10",
+        "charged": 32,
+        "reserved": 2,
+        "cap": 100
+      }
+    },
+    "hosts": [
+      {
+        "name": "atlas",
+        "ready": true,
+        "cpu": [
+          33,
+          38,
+          34,
+          26,
+          20,
+          20,
+          24,
+          28,
+          31,
+          32,
+          32,
+          28
+        ],
+        "used": 22,
+        "total": 32,
+        "url": "#"
+      },
+      {
+        "name": "nova",
+        "ready": true,
+        "cpu": [
+          14,
+          25,
+          40,
+          46,
+          38,
+          24,
+          16,
+          20,
+          31,
+          39,
+          39,
+          33
+        ],
+        "used": 17,
+        "total": 32,
+        "url": "#"
+      },
+      {
+        "name": "echo",
+        "ready": true,
+        "cpu": [
+          31,
+          20,
+          19,
+          31,
+          45,
+          49,
+          40,
+          24,
+          16,
+          22,
+          37,
+          48
+        ],
+        "used": 11,
+        "total": 32,
+        "url": "#"
+      },
+      {
+        "name": "luna",
+        "ready": true,
+        "cpu": [
+          41,
+          38,
+          32,
+          27,
+          28,
+          37,
+          46,
+          49,
+          40,
+          26,
+          20,
+          27
+        ],
+        "used": 19,
+        "total": 32,
+        "url": "#"
+      }
+    ],
+    "directory": {
+      "links": [
+        {
+          "name": "Plex",
+          "id": "app0",
+          "category": "Favorites",
+          "url": "https://plex.example.org"
+        },
+        {
+          "name": "Internal Git",
+          "id": "app1",
+          "category": "Favorites",
+          "url": "https://internalgit.example.org"
+        },
+        {
+          "name": "Unifi",
+          "id": "app2",
+          "category": "Favorites",
+          "url": "https://unifi.example.org"
+        },
+        {
+          "name": "Headlamp",
+          "id": "app3",
+          "category": "Favorites",
+          "url": "https://headlamp.example.org"
+        },
+        {
+          "name": "Synology",
+          "id": "app4",
+          "category": "Media",
+          "url": "https://synology.example.org"
+        },
+        {
+          "name": "Radarr",
+          "id": "app5",
+          "category": "Media",
+          "url": "https://radarr.example.org"
+        },
+        {
+          "name": "Sonarr",
+          "id": "app6",
+          "category": "Media",
+          "url": "https://sonarr.example.org"
+        },
+        {
+          "name": "Jellyfin",
+          "id": "app7",
+          "category": "Media",
+          "url": "https://jellyfin.example.org"
+        },
+        {
+          "name": "Uptime",
+          "id": "app8",
+          "category": "Monitoring",
+          "url": "https://uptime.example.org"
+        },
+        {
+          "name": "Network maps",
+          "id": "app9",
+          "category": "Monitoring",
+          "url": "https://networkmaps.example.org"
+        },
+        {
+          "name": "Metrics",
+          "id": "app10",
+          "category": "Monitoring",
+          "url": "https://metrics.example.org"
+        },
+        {
+          "name": "Log search",
+          "id": "app11",
+          "category": "Monitoring",
+          "url": "https://logsearch.example.org"
+        },
+        {
+          "name": "Archive",
+          "id": "app12",
+          "category": "Workspace",
+          "url": "https://archive.example.org"
+        },
+        {
+          "name": "Calendar",
+          "id": "app13",
+          "category": "Workspace",
+          "url": "https://calendar.example.org"
+        },
+        {
+          "name": "Notes",
+          "id": "app14",
+          "category": "Workspace",
+          "url": "https://notes.example.org"
+        },
+        {
+          "name": "Photos",
+          "id": "app15",
+          "category": "Workspace",
+          "url": "https://photos.example.org"
+        }
+      ],
+      "dev": [
+        {
+          "name": "Archive",
+          "id": "app12",
+          "category": "Workspace",
+          "url": "https://archive.example.org"
+        },
+        {
+          "name": "Calendar",
+          "id": "app13",
+          "category": "Workspace",
+          "url": "https://calendar.example.org"
+        },
+        {
+          "name": "Notes",
+          "id": "app14",
+          "category": "Workspace",
+          "url": "https://notes.example.org"
+        },
+        {
+          "name": "Photos",
+          "id": "app15",
+          "category": "Workspace",
+          "url": "https://photos.example.org"
+        }
+      ]
+    },
+    "uptime": [
+      {
+        "name": "Plex",
+        "id": "app0",
+        "category": "Favorites",
+        "url": "https://plex.example.org",
+        "ratio": 99.98,
+        "state": "success",
+        "days": [
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100
+        ]
+      },
+      {
+        "name": "Internal Git",
+        "id": "app1",
+        "category": "Favorites",
+        "url": "https://internalgit.example.org",
+        "ratio": 99.98,
+        "state": "success",
+        "days": [
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100
+        ]
+      },
+      {
+        "name": "Unifi",
+        "id": "app2",
+        "category": "Favorites",
+        "url": "https://unifi.example.org",
+        "ratio": 99.98,
+        "state": "success",
+        "days": [
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100
+        ]
+      },
+      {
+        "name": "Headlamp",
+        "id": "app3",
+        "category": "Favorites",
+        "url": "https://headlamp.example.org",
+        "ratio": 99.98,
+        "state": "success",
+        "days": [
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100
+        ]
+      },
+      {
+        "name": "Synology",
+        "id": "app4",
+        "category": "Media",
+        "url": "https://synology.example.org",
+        "ratio": 99.98,
+        "state": "success",
+        "days": [
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100
+        ]
+      },
+      {
+        "name": "Radarr",
+        "id": "app5",
+        "category": "Media",
+        "url": "https://radarr.example.org",
+        "ratio": 99.98,
+        "state": "success",
+        "days": [
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100
+        ]
+      },
+      {
+        "name": "Sonarr",
+        "id": "app6",
+        "category": "Media",
+        "url": "https://sonarr.example.org",
+        "ratio": 99.98,
+        "state": "success",
+        "days": [
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100
+        ]
+      },
+      {
+        "name": "Jellyfin",
+        "id": "app7",
+        "category": "Media",
+        "url": "https://jellyfin.example.org",
+        "ratio": 99.98,
+        "state": "success",
+        "days": [
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100
+        ]
+      }
+    ],
+    "tasks": [
+      {
+        "name": "archive-index",
+        "category": "Maintenance",
+        "namespace": "library",
+        "history": [],
+        "assignmentChecked": "2026-10-16T22:10:22.000Z",
+        "last": 1792188142,
+        "next_schedule_time": 1792189822,
+        "result": "Failed",
+        "assigned": "atlas",
+        "hosts": [
+          "atlas"
+        ],
+        "schedule": "0 * * * *",
+        "zone": "Eastern",
+        "status_last_successful_time": 1792184722
+      },
+      {
+        "name": "assets-sync",
+        "category": "Backups",
+        "namespace": "archive",
+        "history": [],
+        "assignmentChecked": "2026-10-16T22:10:22.000Z",
+        "last": 1792187962,
+        "next_schedule_time": 1792190422,
+        "result": "Succeeded",
+        "assigned": "nova",
+        "hosts": [
+          "nova"
+        ],
+        "schedule": "0 * * * *",
+        "zone": "Eastern",
+        "status_last_successful_time": 1792184722
+      },
+      {
+        "name": "daily-digest",
+        "category": "Reports",
+        "namespace": "reports",
+        "history": [],
+        "assignmentChecked": "2026-10-16T22:10:22.000Z",
+        "last": 1792187782,
+        "next_schedule_time": 1792191022,
+        "result": "Succeeded",
+        "assigned": "echo",
+        "hosts": [
+          "echo"
+        ],
+        "schedule": "0 * * * *",
+        "zone": "Eastern",
+        "status_last_successful_time": 1792184722
+      },
+      {
+        "name": "database-backup",
+        "category": "Backups",
+        "namespace": "database",
+        "history": [],
+        "assignmentChecked": "2026-10-16T22:10:22.000Z",
+        "last": 1792187602,
+        "next_schedule_time": 1792191622,
+        "result": "Succeeded",
+        "assigned": "luna",
+        "hosts": [
+          "luna"
+        ],
+        "schedule": "0 * * * *",
+        "zone": "Eastern",
+        "status_last_successful_time": 1792184722
+      },
+      {
+        "name": "feed-refresh",
+        "category": "Publishing",
+        "namespace": "web",
+        "history": [],
+        "assignmentChecked": "2026-10-16T22:10:22.000Z",
+        "last": 1792187422,
+        "next_schedule_time": 1792192222,
+        "result": "Succeeded",
+        "assigned": "atlas",
+        "hosts": [
+          "atlas"
+        ],
+        "schedule": "0 * * * *",
+        "zone": "Eastern",
+        "status_last_successful_time": 1792184722
+      },
+      {
+        "name": "image-audit",
+        "category": "Maintenance",
+        "namespace": "library",
+        "history": [],
+        "assignmentChecked": "2026-10-16T22:10:22.000Z",
+        "last": 1792187242,
+        "next_schedule_time": 1792192822,
+        "result": "Succeeded",
+        "assigned": "nova",
+        "hosts": [
+          "nova"
+        ],
+        "schedule": "0 * * * *",
+        "zone": "Eastern",
+        "status_last_successful_time": 1792184722
+      },
+      {
+        "name": "library-check",
+        "category": "Backups",
+        "namespace": "archive",
+        "history": [],
+        "assignmentChecked": "2026-10-16T22:10:22.000Z",
+        "last": 1792187062,
+        "next_schedule_time": 1792193422,
+        "result": "Succeeded",
+        "assigned": "echo",
+        "hosts": [
+          "echo"
+        ],
+        "schedule": "0 * * * *",
+        "zone": "Eastern",
+        "status_last_successful_time": 1792184722
+      },
+      {
+        "name": "media-index",
+        "category": "Reports",
+        "namespace": "reports",
+        "history": [],
+        "assignmentChecked": "2026-10-16T22:10:22.000Z",
+        "last": 1792186882,
+        "next_schedule_time": 1792194022,
+        "result": "Succeeded",
+        "assigned": "luna",
+        "hosts": [
+          "luna"
+        ],
+        "schedule": "0 * * * *",
+        "zone": "Eastern",
+        "status_last_successful_time": 1792184722
+      },
+      {
+        "name": "metrics-rollup",
+        "category": "Backups",
+        "namespace": "database",
+        "history": [],
+        "assignmentChecked": "2026-10-16T22:10:22.000Z",
+        "last": 1792186702,
+        "next_schedule_time": 1792194622,
+        "result": "Succeeded",
+        "assigned": "atlas",
+        "hosts": [
+          "atlas"
+        ],
+        "schedule": "0 * * * *",
+        "zone": "Eastern",
+        "status_last_successful_time": 1792184722
+      },
+      {
+        "name": "photos-copy",
+        "category": "Publishing",
+        "namespace": "web",
+        "history": [],
+        "assignmentChecked": "2026-10-16T22:10:22.000Z",
+        "last": 1792186522,
+        "next_schedule_time": 1792195222,
+        "result": "Succeeded",
+        "assigned": "nova",
+        "hosts": [
+          "nova"
+        ],
+        "schedule": "0 * * * *",
+        "zone": "Eastern",
+        "status_last_successful_time": 1792184722
+      },
+      {
+        "name": "release-report",
+        "category": "Maintenance",
+        "namespace": "library",
+        "history": [],
+        "assignmentChecked": "2026-10-16T22:10:22.000Z",
+        "last": 1792186342,
+        "next_schedule_time": 1792195822,
+        "result": "Succeeded",
+        "assigned": "echo",
+        "hosts": [
+          "echo"
+        ],
+        "schedule": "0 * * * *",
+        "zone": "Eastern",
+        "status_last_successful_time": 1792184722
+      },
+      {
+        "name": "site-build",
+        "category": "Backups",
+        "namespace": "archive",
+        "history": [],
+        "assignmentChecked": "2026-10-16T22:10:22.000Z",
+        "last": 1792186162,
+        "next_schedule_time": 1792196422,
+        "result": "Succeeded",
+        "assigned": "luna",
+        "hosts": [
+          "luna"
+        ],
+        "schedule": "0 * * * *",
+        "zone": "Eastern",
+        "status_last_successful_time": 1792184722
+      },
+      {
+        "name": "storage-check",
+        "category": "Reports",
+        "namespace": "reports",
+        "history": [],
+        "assignmentChecked": "2026-10-16T22:10:22.000Z",
+        "last": 1792185982,
+        "next_schedule_time": 1792197022,
+        "result": "Succeeded",
+        "assigned": "atlas",
+        "hosts": [
+          "atlas"
+        ],
+        "schedule": "0 * * * *",
+        "zone": "Eastern",
+        "status_last_successful_time": 1792184722
+      },
+      {
+        "name": "weekly-recap",
+        "category": "Backups",
+        "namespace": "database",
+        "history": [],
+        "assignmentChecked": "2026-10-16T22:10:22.000Z",
+        "last": 1792185802,
+        "next_schedule_time": 1792197622,
+        "result": "Succeeded",
+        "assigned": "nova",
+        "hosts": [
+          "nova"
+        ],
+        "schedule": "0 * * * *",
+        "zone": "Eastern",
+        "status_last_successful_time": 1792184722
+      }
+    ],
+    "updates": {
+      "rows": [
+        {
+          "image": "example/gateway:1.2",
+          "installed": "1.2",
+          "state": "newer-tag",
+          "target": "1.3",
+          "change": "Minor",
+          "priority": "High",
+          "base": "Medium",
+          "rank": 2,
+          "basis": "Running",
+          "namespaces": [
+            "demo"
+          ],
+          "scans": [
+            {
+              "issues": [
+                {
+                  "id": "DEMO-1",
+                  "package": "sample-library",
+                  "version": "1.0",
+                  "fix": "1.1",
+                  "severity": "MEDIUM",
+                  "kev": false
+                }
+              ],
+              "digest": "sample-image-0",
+              "at": 1792188122,
+              "workloads": []
+            }
+          ],
+          "notes": [],
+          "counts": {
+            "CRITICAL": 0,
+            "HIGH": 0
+          },
+          "fixable": 1,
+          "total": 1,
+          "kev": 0,
+          "exposure": "External",
+          "publicServices": [
+            "site"
+          ]
+        },
+        {
+          "image": "example/reader:1.2",
+          "installed": "1.2",
+          "state": "newer-tag",
+          "target": "1.3",
+          "change": "Minor",
+          "priority": "Medium",
+          "base": "Medium",
+          "rank": 3,
+          "basis": "Running",
+          "namespaces": [
+            "demo"
+          ],
+          "scans": [
+            {
+              "issues": [
+                {
+                  "id": "DEMO-2",
+                  "package": "sample-library",
+                  "version": "1.0",
+                  "fix": "1.1",
+                  "severity": "MEDIUM",
+                  "kev": false
+                }
+              ],
+              "digest": "sample-image-1",
+              "at": 1792188122,
+              "workloads": []
+            }
+          ],
+          "notes": [],
+          "counts": {
+            "CRITICAL": 0,
+            "HIGH": 0
+          },
+          "fixable": 1,
+          "total": 1,
+          "kev": 0,
+          "exposure": "Internal",
+          "publicServices": []
+        },
+        {
+          "image": "example/catalog:1.2",
+          "installed": "1.2",
+          "state": "newer-tag",
+          "target": "1.3",
+          "change": "Minor",
+          "priority": "Low",
+          "base": "Low",
+          "rank": 4,
+          "basis": "Running",
+          "namespaces": [
+            "demo"
+          ],
+          "scans": [
+            {
+              "issues": [
+                {
+                  "id": "DEMO-3",
+                  "package": "sample-library",
+                  "version": "1.0",
+                  "fix": "1.1",
+                  "severity": "LOW",
+                  "kev": false
+                }
+              ],
+              "digest": "sample-image-2",
+              "at": 1792188122,
+              "workloads": []
+            }
+          ],
+          "notes": [],
+          "counts": {
+            "CRITICAL": 0,
+            "HIGH": 0
+          },
+          "fixable": 1,
+          "total": 1,
+          "kev": 0,
+          "exposure": "Internal",
+          "publicServices": []
+        },
+        {
+          "image": "example/worker:1.2",
+          "installed": "1.2",
+          "state": "match",
+          "target": "1.2",
+          "change": "None",
+          "priority": "No findings",
+          "base": "No findings",
+          "rank": 5,
+          "basis": "Running",
+          "namespaces": [
+            "demo"
+          ],
+          "scans": [
+            {
+              "issues": [],
+              "digest": "sample-image-3",
+              "at": 1792188122,
+              "workloads": []
+            }
+          ],
+          "notes": [],
+          "counts": {
+            "CRITICAL": 0,
+            "HIGH": 0
+          },
+          "fixable": 0,
+          "total": 0,
+          "kev": 0,
+          "exposure": "Internal",
+          "publicServices": []
+        },
+        {
+          "image": "example/search:1.2",
+          "installed": "1.2",
+          "state": "match",
+          "target": "1.2",
+          "change": "None",
+          "priority": "No findings",
+          "base": "No findings",
+          "rank": 6,
+          "basis": "Running",
+          "namespaces": [
+            "demo"
+          ],
+          "scans": [
+            {
+              "issues": [],
+              "digest": "sample-image-4",
+              "at": 1792188122,
+              "workloads": []
+            }
+          ],
+          "notes": [],
+          "counts": {
+            "CRITICAL": 0,
+            "HIGH": 0
+          },
+          "fixable": 0,
+          "total": 0,
+          "kev": 0,
+          "exposure": "Internal",
+          "publicServices": []
+        },
+        {
+          "image": "example/library:1.2",
+          "installed": "1.2",
+          "state": "match",
+          "target": "1.2",
+          "change": "None",
+          "priority": "No findings",
+          "base": "No findings",
+          "rank": 6,
+          "basis": "Running",
+          "namespaces": [
+            "demo"
+          ],
+          "scans": [
+            {
+              "issues": [],
+              "digest": "sample-image-5",
+              "at": 1792188122,
+              "workloads": []
+            }
+          ],
+          "notes": [],
+          "counts": {
+            "CRITICAL": 0,
+            "HIGH": 0
+          },
+          "fixable": 0,
+          "total": 0,
+          "kev": 0,
+          "exposure": "Internal",
+          "publicServices": []
+        },
+        {
+          "image": "example/queue:1.2",
+          "installed": "1.2",
+          "state": "match",
+          "target": "1.2",
+          "change": "None",
+          "priority": "No findings",
+          "base": "No findings",
+          "rank": 6,
+          "basis": "Running",
+          "namespaces": [
+            "demo"
+          ],
+          "scans": [
+            {
+              "issues": [],
+              "digest": "sample-image-6",
+              "at": 1792188122,
+              "workloads": []
+            }
+          ],
+          "notes": [],
+          "counts": {
+            "CRITICAL": 0,
+            "HIGH": 0
+          },
+          "fixable": 0,
+          "total": 0,
+          "kev": 0,
+          "exposure": "Internal",
+          "publicServices": []
+        },
+        {
+          "image": "example/website:1.2",
+          "installed": "1.2",
+          "state": "match",
+          "target": "1.2",
+          "change": "None",
+          "priority": "No findings",
+          "base": "No findings",
+          "rank": 6,
+          "basis": "Running",
+          "namespaces": [
+            "demo"
+          ],
+          "scans": [
+            {
+              "issues": [],
+              "digest": "sample-image-7",
+              "at": 1792188122,
+              "workloads": []
+            }
+          ],
+          "notes": [],
+          "counts": {
+            "CRITICAL": 0,
+            "HIGH": 0
+          },
+          "fixable": 0,
+          "total": 0,
+          "kev": 0,
+          "exposure": "Internal",
+          "publicServices": []
+        },
+        {
+          "image": "example/feed:1.2",
+          "installed": "1.2",
+          "state": "match",
+          "target": "1.2",
+          "change": "None",
+          "priority": "No findings",
+          "base": "No findings",
+          "rank": 6,
+          "basis": "Running",
+          "namespaces": [
+            "demo"
+          ],
+          "scans": [
+            {
+              "issues": [],
+              "digest": "sample-image-8",
+              "at": 1792188122,
+              "workloads": []
+            }
+          ],
+          "notes": [],
+          "counts": {
+            "CRITICAL": 0,
+            "HIGH": 0
+          },
+          "fixable": 0,
+          "total": 0,
+          "kev": 0,
+          "exposure": "Internal",
+          "publicServices": []
+        },
+        {
+          "image": "example/notebook:1.2",
+          "installed": "1.2",
+          "state": "match",
+          "target": "1.2",
+          "change": "None",
+          "priority": "No findings",
+          "base": "No findings",
+          "rank": 6,
+          "basis": "Running",
+          "namespaces": [
+            "demo"
+          ],
+          "scans": [
+            {
+              "issues": [],
+              "digest": "sample-image-9",
+              "at": 1792188122,
+              "workloads": []
+            }
+          ],
+          "notes": [],
+          "counts": {
+            "CRITICAL": 0,
+            "HIGH": 0
+          },
+          "fixable": 0,
+          "total": 0,
+          "kev": 0,
+          "exposure": "Internal",
+          "publicServices": []
+        }
+      ],
+      "started": "2026-10-16T22:10:22.000Z",
+      "audit": {
+        "db": "2026-10-16",
+        "catalog": "2026-10-16",
+        "started": 1792187822,
+        "finished": 1792188122,
+        "total": 10,
+        "checked": 10
+      }
+    },
+    "updateSummary": {
+      "rows": [
+        {
+          "state": "newer-tag",
+          "priority": "High",
+          "kev": 0,
+          "basis": "Running"
+        },
+        {
+          "state": "newer-tag",
+          "priority": "Medium",
+          "kev": 0,
+          "basis": "Running"
+        },
+        {
+          "state": "newer-tag",
+          "priority": "Low",
+          "kev": 0,
+          "basis": "Running"
+        },
+        {
+          "state": "match",
+          "priority": "No findings",
+          "kev": 0,
+          "basis": "Running"
+        },
+        {
+          "state": "match",
+          "priority": "No findings",
+          "kev": 0,
+          "basis": "Running"
+        },
+        {
+          "state": "match",
+          "priority": "No findings",
+          "kev": 0,
+          "basis": "Running"
+        },
+        {
+          "state": "match",
+          "priority": "No findings",
+          "kev": 0,
+          "basis": "Running"
+        },
+        {
+          "state": "match",
+          "priority": "No findings",
+          "kev": 0,
+          "basis": "Running"
+        },
+        {
+          "state": "match",
+          "priority": "No findings",
+          "kev": 0,
+          "basis": "Running"
+        },
+        {
+          "state": "match",
+          "priority": "No findings",
+          "kev": 0,
+          "basis": "Running"
+        }
+      ]
+    },
+    "media": {
+      "streams": 2,
+      "bandwidth": 6600,
+      "transcodes": 0,
+      "sessions": [
+        {
+          "title": "Sea Glass",
+          "detail": "Coastal Stories",
+          "progress": 22,
+          "bandwidth": 1200,
+          "state": "Playing",
+          "player": "Tablet",
+          "viewer": "Reader",
+          "location": "lan",
+          "decision": "Direct Play",
+          "quality": "HD"
+        },
+        {
+          "title": "The Alpine Trail",
+          "detail": "Episode 03 \u00b7 Summit",
+          "progress": 63,
+          "bandwidth": 5400,
+          "state": "Playing",
+          "player": "TV",
+          "viewer": "Guest",
+          "location": "lan",
+          "decision": "Direct Play",
+          "quality": "HD"
+        }
+      ]
+    },
+    "library": {
+      "sonarr_series_total": 82,
+      "sonarr_episode_downloaded_total": 1234,
+      "sonarr_episode_missing_total": 17,
+      "radarr_movie_downloaded_total": 268,
+      "radarr_movie_total": 290
+    },
+    "recent": [
+      {
+        "title": "Slow Orbit",
+        "detail": "HD \u00b7 Movie"
+      },
+      {
+        "title": "North Pier",
+        "detail": "HD \u00b7 Movie"
+      },
+      {
+        "title": "Beach Glass",
+        "detail": "HD \u00b7 Movie"
+      },
+      {
+        "title": "High Water",
+        "detail": "HD \u00b7 Movie"
+      },
+      {
+        "title": "Autumn Sky",
+        "detail": "HD \u00b7 Movie"
+      },
+      {
+        "title": "The Alpine Trail",
+        "detail": "HD \u00b7 Movie"
+      },
+      {
+        "title": "Last Tram",
+        "detail": "HD \u00b7 Movie"
+      },
+      {
+        "title": "Cloud Forest",
+        "detail": "HD \u00b7 Movie"
+      },
+      {
+        "title": "Frost Line",
+        "detail": "HD \u00b7 Movie"
+      },
+      {
+        "title": "Midway",
+        "detail": "HD \u00b7 Movie"
+      }
+    ],
+    "calendar": {
+      "film": [
+        {
+          "title": "Winter Moon",
+          "kind": "Movie",
+          "when": "2026-10-16",
+          "release": "Digital",
+          "detail": "HD"
+        },
+        {
+          "title": "Juniper",
+          "kind": "Movie",
+          "when": "2026-10-17",
+          "release": "Digital",
+          "detail": "HD"
+        },
+        {
+          "title": "Harbor Lights",
+          "kind": "Movie",
+          "when": "2026-10-18",
+          "release": "Digital",
+          "detail": "HD"
+        }
+      ]
+    },
+    "weather": {
+      "at": 1792188622,
+      "temp": 61,
+      "description": "Light Rain"
+    },
+    "office": [
+      {
+        "id": "infra",
+        "name": "Ada",
+        "room": "Information Technology",
+        "role": "Engineer",
+        "state": "working",
+        "phase": "coding",
+        "start": 1792188442,
+        "client": "desktop"
+      },
+      {
+        "id": "leo",
+        "name": "Leo",
+        "room": "Information Technology",
+        "role": "Engineer",
+        "state": "idle",
+        "phase": "coding",
+        "start": 1792188442,
+        "client": "desktop"
+      },
+      {
+        "id": "rae",
+        "name": "Rae",
+        "room": "Workshop",
+        "role": "Engineer",
+        "state": "idle",
+        "phase": "coding",
+        "start": 1792188442,
+        "client": "desktop"
+      },
+      {
+        "id": "sam",
+        "name": "Sam",
+        "room": "Arcade",
+        "role": "Engineer",
+        "state": "working",
+        "phase": "coding",
+        "start": 1792188442,
+        "client": "desktop"
+      },
+      {
+        "id": "kiosk",
+        "name": "Kit",
+        "room": "Arcade",
+        "role": "Engineer",
+        "state": "idle",
+        "phase": "coding",
+        "start": 1792188442,
+        "client": "desktop"
+      },
+      {
+        "id": "kai",
+        "name": "Kai",
+        "room": "Static Websites",
+        "role": "Engineer",
+        "state": "idle",
+        "phase": "coding",
+        "start": 1792188442,
+        "client": "desktop"
+      },
+      {
+        "id": "alex",
+        "name": "Alex",
+        "room": "Studio",
+        "role": "Engineer",
+        "state": "working",
+        "phase": "coding",
+        "start": 1792188442,
+        "client": "desktop"
+      },
+      {
+        "id": "jo",
+        "name": "Jo",
+        "room": "Collections",
+        "role": "Engineer",
+        "state": "idle",
+        "phase": "coding",
+        "start": 1792188442,
+        "client": "desktop"
+      },
+      {
+        "id": "max",
+        "name": "Max",
+        "room": "Collections",
+        "role": "Engineer",
+        "state": "idle",
+        "phase": "coding",
+        "start": 1792188442,
+        "client": "desktop"
+      },
+      {
+        "id": "ari",
+        "name": "Ari",
+        "room": "Publishing",
+        "role": "Engineer",
+        "state": "working",
+        "phase": "coding",
+        "start": 1792188442,
+        "client": "desktop"
+      },
+      {
+        "id": "sky",
+        "name": "Sky",
+        "room": "Publishing",
+        "role": "Engineer",
+        "state": "idle",
+        "phase": "coding",
+        "start": 1792188442,
+        "client": "desktop"
+      },
+      {
+        "id": "ash",
+        "name": "Ash",
+        "room": "Publishing",
+        "role": "Engineer",
+        "state": "idle",
+        "phase": "coding",
+        "start": 1792188442,
+        "client": "desktop"
+      }
+    ],
+    "development": {
+      "forgejo": {
+        "at": 1792188622,
+        "rows": [
+          {
+            "name": "weather",
+            "missing": [],
+            "branch": "main",
+            "open": 1,
+            "last": 1792188122,
+            "commits": [
+              [
+                1792188022,
+                "af3c2d1",
+                "Align rain with the clock digits"
+              ],
+              [
+                1792141522,
+                "af44199",
+                "Cache the latest forecast"
+              ],
+              [
+                1792095022,
+                "af4c061",
+                "Respect reduced motion"
+              ],
+              [
+                1792048522,
+                "af53f29",
+                "Show local sunset"
+              ],
+              [
+                1792002022,
+                "af5bdf1",
+                "Refresh the moon phase"
+              ],
+              [
+                1791955522,
+                "af63cb9",
+                "Align rain with the clock digits"
+              ],
+              [
+                1791909022,
+                "af6bb81",
+                "Cache the latest forecast"
+              ],
+              [
+                1791862522,
+                "af73a49",
+                "Respect reduced motion"
+              ],
+              [
+                1791816022,
+                "af7b911",
+                "Show local sunset"
+              ],
+              [
+                1791769522,
+                "af837d9",
+                "Refresh the moon phase"
+              ],
+              [
+                1791723022,
+                "af8b6a1",
+                "Align rain with the clock digits"
+              ],
+              [
+                1791676522,
+                "af93569",
+                "Cache the latest forecast"
+              ]
+            ],
+            "pulls": [
+              [
+                1792188022,
+                4,
+                "Add keyboard shortcuts",
+                false
+              ]
+            ],
+            "run": [
+              1792188522,
+              12,
+              "success",
+              "Checks"
+            ]
+          },
+          {
+            "name": "library",
+            "missing": [],
+            "branch": "main",
+            "open": 1,
+            "last": 1792188122,
+            "commits": [
+              [
+                1792180822,
+                "af408e5",
+                "Sort albums by release date"
+              ],
+              [
+                1792134322,
+                "af487ad",
+                "Group recently added titles"
+              ],
+              [
+                1792087822,
+                "af50675",
+                "Handle missing cover art"
+              ],
+              [
+                1792041322,
+                "af5853d",
+                "Keep playback progress"
+              ],
+              [
+                1791994822,
+                "af60405",
+                "Update calendar labels"
+              ],
+              [
+                1791948322,
+                "af682cd",
+                "Sort albums by release date"
+              ],
+              [
+                1791901822,
+                "af70195",
+                "Group recently added titles"
+              ],
+              [
+                1791855322,
+                "af7805d",
+                "Handle missing cover art"
+              ],
+              [
+                1791808822,
+                "af7ff25",
+                "Keep playback progress"
+              ],
+              [
+                1791762322,
+                "af87ded",
+                "Update calendar labels"
+              ],
+              [
+                1791715822,
+                "af8fcb5",
+                "Sort albums by release date"
+              ],
+              [
+                1791669322,
+                "af97b7d",
+                "Group recently added titles"
+              ]
+            ],
+            "pulls": [
+              [
+                1792188022,
+                4,
+                "Add keyboard shortcuts",
+                false
+              ]
+            ],
+            "run": [
+              1792188522,
+              12,
+              "success",
+              "Checks"
+            ]
+          }
+        ]
+      },
+      "github": {
+        "at": 1792188622,
+        "rows": [
+          {
+            "name": "dashboard",
+            "missing": [],
+            "branch": "main",
+            "open": 1,
+            "last": 1792188122,
+            "commits": [
+              [
+                1792184422,
+                "af3e5db",
+                "Restore focus after closing search"
+              ],
+              [
+                1792137922,
+                "af464a3",
+                "Add a daily summary view"
+              ],
+              [
+                1792091422,
+                "af4e36b",
+                "Keep gaps visible in charts"
+              ],
+              [
+                1792044922,
+                "af56233",
+                "Test the offline cache"
+              ],
+              [
+                1791998422,
+                "af5e0fb",
+                "Label the latest snapshot"
+              ],
+              [
+                1791951922,
+                "af65fc3",
+                "Restore focus after closing search"
+              ],
+              [
+                1791905422,
+                "af6de8b",
+                "Add a daily summary view"
+              ],
+              [
+                1791858922,
+                "af75d53",
+                "Keep gaps visible in charts"
+              ],
+              [
+                1791812422,
+                "af7dc1b",
+                "Test the offline cache"
+              ],
+              [
+                1791765922,
+                "af85ae3",
+                "Label the latest snapshot"
+              ],
+              [
+                1791719422,
+                "af8d9ab",
+                "Restore focus after closing search"
+              ],
+              [
+                1791672922,
+                "af95873",
+                "Add a daily summary view"
+              ]
+            ],
+            "pulls": [
+              [
+                1792188022,
+                4,
+                "Add keyboard shortcuts",
+                false
+              ]
+            ],
+            "run": [
+              1792188522,
+              12,
+              "success",
+              "Checks"
+            ]
+          }
+        ]
+      }
+    },
+    "infra24": {
+      "bounds": {
+        "start": 1792102222,
+        "end": 1792188622,
+        "step": 900
+      },
+      "cpu": [
+        [
+          "atlas",
+          [
+            [
+              1792102222,
+              34
+            ],
+            [
+              1792103122,
+              36
+            ],
+            [
+              1792104022,
+              36
+            ],
+            [
+              1792104922,
+              34
+            ],
+            [
+              1792105822,
+              32
+            ],
+            [
+              1792106722,
+              31
+            ],
+            [
+              1792107622,
+              32
+            ],
+            [
+              1792108522,
+              34
+            ],
+            [
+              1792109422,
+              36
+            ],
+            [
+              1792110322,
+              37
+            ],
+            [
+              1792111222,
+              35
+            ],
+            [
+              1792112122,
+              32
+            ],
+            [
+              1792113022,
+              27
+            ],
+            [
+              1792113922,
+              23
+            ],
+            [
+              1792114822,
+              19
+            ],
+            [
+              1792115722,
+              18
+            ],
+            [
+              1792116622,
+              19
+            ],
+            [
+              1792117522,
+              22
+            ],
+            [
+              1792118422,
+              24
+            ],
+            [
+              1792119322,
+              25
+            ],
+            [
+              1792120222,
+              25
+            ],
+            [
+              1792121122,
+              24
+            ],
+            [
+              1792122022,
+              22
+            ],
+            [
+              1792122922,
+              21
+            ],
+            [
+              1792123822,
+              23
+            ],
+            [
+              1792124722,
+              27
+            ],
+            [
+              1792125622,
+              33
+            ],
+            [
+              1792126522,
+              39
+            ],
+            [
+              1792127422,
+              43
+            ],
+            [
+              1792128322,
+              44
+            ],
+            [
+              1792129222,
+              42
+            ],
+            [
+              1792130122,
+              36
+            ],
+            [
+              1792131022,
+              30
+            ],
+            [
+              1792131922,
+              24
+            ],
+            [
+              1792132822,
+              21
+            ],
+            [
+              1792133722,
+              22
+            ],
+            [
+              1792134622,
+              24
+            ],
+            [
+              1792135522,
+              27
+            ],
+            [
+              1792136422,
+              29
+            ],
+            [
+              1792137322,
+              29
+            ],
+            [
+              1792138222,
+              26
+            ],
+            [
+              1792139122,
+              22
+            ],
+            [
+              1792140022,
+              17
+            ],
+            [
+              1792140922,
+              15
+            ],
+            [
+              1792141822,
+              15
+            ],
+            [
+              1792142722,
+              19
+            ],
+            [
+              1792143622,
+              25
+            ],
+            [
+              1792144522,
+              31
+            ],
+            [
+              1792145422,
+              36
+            ],
+            [
+              1792146322,
+              39
+            ],
+            [
+              1792147222,
+              39
+            ],
+            [
+              1792148122,
+              37
+            ],
+            [
+              1792149022,
+              34
+            ],
+            [
+              1792149922,
+              32
+            ],
+            [
+              1792150822,
+              31
+            ],
+            [
+              1792151722,
+              32
+            ],
+            [
+              1792152622,
+              33
+            ],
+            [
+              1792153522,
+              33
+            ],
+            [
+              1792154422,
+              32
+            ],
+            [
+              1792155322,
+              29
+            ],
+            [
+              1792156222,
+              25
+            ],
+            [
+              1792157122,
+              20
+            ],
+            [
+              1792158022,
+              17
+            ],
+            [
+              1792158922,
+              16
+            ],
+            [
+              1792159822,
+              18
+            ],
+            [
+              1792160722,
+              21
+            ],
+            [
+              1792161622,
+              25
+            ],
+            [
+              1792162522,
+              28
+            ],
+            [
+              1792163422,
+              29
+            ],
+            [
+              1792164322,
+              28
+            ],
+            [
+              1792165222,
+              26
+            ],
+            [
+              1792166122,
+              25
+            ],
+            [
+              1792167022,
+              26
+            ],
+            [
+              1792167922,
+              29
+            ],
+            [
+              1792168822,
+              33
+            ],
+            [
+              1792169722,
+              39
+            ],
+            [
+              1792170622,
+              43
+            ],
+            [
+              1792171522,
+              44
+            ],
+            [
+              1792172422,
+              42
+            ],
+            [
+              1792173322,
+              36
+            ],
+            [
+              1792174222,
+              29
+            ],
+            [
+              1792175122,
+              22
+            ],
+            [
+              1792176022,
+              18
+            ],
+            [
+              1792176922,
+              17
+            ],
+            [
+              1792177822,
+              19
+            ],
+            [
+              1792178722,
+              23
+            ],
+            [
+              1792179622,
+              26
+            ],
+            [
+              1792180522,
+              28
+            ],
+            [
+              1792181422,
+              27
+            ],
+            [
+              1792182322,
+              24
+            ],
+            [
+              1792183222,
+              21
+            ],
+            [
+              1792184122,
+              18
+            ],
+            [
+              1792185022,
+              18
+            ],
+            [
+              1792185922,
+              21
+            ],
+            [
+              1792186822,
+              27
+            ],
+            [
+              1792187722,
+              33
+            ],
+            [
+              1792188622,
+              38
+            ]
+          ]
+        ],
+        [
+          "nova",
+          [
+            [
+              1792102222,
+              40
+            ],
+            [
+              1792103122,
+              43
+            ],
+            [
+              1792104022,
+              43
+            ],
+            [
+              1792104922,
+              40
+            ],
+            [
+              1792105822,
+              38
+            ],
+            [
+              1792106722,
+              37
+            ],
+            [
+              1792107622,
+              38
+            ],
+            [
+              1792108522,
+              40
+            ],
+            [
+              1792109422,
+              42
+            ],
+            [
+              1792110322,
+              43
+            ],
+            [
+              1792111222,
+              42
+            ],
+            [
+              1792112122,
+              38
+            ],
+            [
+              1792113022,
+              32
+            ],
+            [
+              1792113922,
+              27
+            ],
+            [
+              1792114822,
+              23
+            ],
+            [
+              1792115722,
+              21
+            ],
+            [
+              1792116622,
+              22
+            ],
+            [
+              1792117522,
+              25
+            ],
+            [
+              1792118422,
+              28
+            ],
+            [
+              1792119322,
+              30
+            ],
+            [
+              1792120222,
+              30
+            ],
+            [
+              1792121122,
+              28
+            ],
+            [
+              1792122022,
+              26
+            ],
+            [
+              1792122922,
+              25
+            ],
+            [
+              1792123822,
+              27
+            ],
+            [
+              1792124722,
+              32
+            ],
+            [
+              1792125622,
+              39
+            ],
+            [
+              1792126522,
+              46
+            ],
+            [
+              1792127422,
+              51
+            ],
+            [
+              1792128322,
+              52
+            ],
+            [
+              1792129222,
+              49
+            ],
+            [
+              1792130122,
+              43
+            ],
+            [
+              1792131022,
+              35
+            ],
+            [
+              1792131922,
+              29
+            ],
+            [
+              1792132822,
+              25
+            ],
+            [
+              1792133722,
+              25
+            ],
+            [
+              1792134622,
+              28
+            ],
+            [
+              1792135522,
+              32
+            ],
+            [
+              1792136422,
+              34
+            ],
+            [
+              1792137322,
+              34
+            ],
+            [
+              1792138222,
+              31
+            ],
+            [
+              1792139122,
+              26
+            ],
+            [
+              1792140022,
+              20
+            ],
+            [
+              1792140922,
+              17
+            ],
+            [
+              1792141822,
+              18
+            ],
+            [
+              1792142722,
+              22
+            ],
+            [
+              1792143622,
+              29
+            ],
+            [
+              1792144522,
+              37
+            ],
+            [
+              1792145422,
+              43
+            ],
+            [
+              1792146322,
+              46
+            ],
+            [
+              1792147222,
+              46
+            ],
+            [
+              1792148122,
+              44
+            ],
+            [
+              1792149022,
+              41
+            ],
+            [
+              1792149922,
+              38
+            ],
+            [
+              1792150822,
+              37
+            ],
+            [
+              1792151722,
+              37
+            ],
+            [
+              1792152622,
+              39
+            ],
+            [
+              1792153522,
+              39
+            ],
+            [
+              1792154422,
+              38
+            ],
+            [
+              1792155322,
+              34
+            ],
+            [
+              1792156222,
+              29
+            ],
+            [
+              1792157122,
+              24
+            ],
+            [
+              1792158022,
+              20
+            ],
+            [
+              1792158922,
+              19
+            ],
+            [
+              1792159822,
+              21
+            ],
+            [
+              1792160722,
+              25
+            ],
+            [
+              1792161622,
+              29
+            ],
+            [
+              1792162522,
+              33
+            ],
+            [
+              1792163422,
+              34
+            ],
+            [
+              1792164322,
+              33
+            ],
+            [
+              1792165222,
+              31
+            ],
+            [
+              1792166122,
+              30
+            ],
+            [
+              1792167022,
+              30
+            ],
+            [
+              1792167922,
+              34
+            ],
+            [
+              1792168822,
+              39
+            ],
+            [
+              1792169722,
+              46
+            ],
+            [
+              1792170622,
+              51
+            ],
+            [
+              1792171522,
+              52
+            ],
+            [
+              1792172422,
+              49
+            ],
+            [
+              1792173322,
+              43
+            ],
+            [
+              1792174222,
+              34
+            ],
+            [
+              1792175122,
+              26
+            ],
+            [
+              1792176022,
+              21
+            ],
+            [
+              1792176922,
+              20
+            ],
+            [
+              1792177822,
+              22
+            ],
+            [
+              1792178722,
+              27
+            ],
+            [
+              1792179622,
+              31
+            ],
+            [
+              1792180522,
+              33
+            ],
+            [
+              1792181422,
+              32
+            ],
+            [
+              1792182322,
+              29
+            ],
+            [
+              1792183222,
+              25
+            ],
+            [
+              1792184122,
+              22
+            ],
+            [
+              1792185022,
+              22
+            ],
+            [
+              1792185922,
+              25
+            ],
+            [
+              1792186822,
+              31
+            ],
+            [
+              1792187722,
+              39
+            ],
+            [
+              1792188622,
+              45
+            ]
+          ]
+        ],
+        [
+          "echo",
+          [
+            [
+              1792102222,
+              59
+            ],
+            [
+              1792103122,
+              62
+            ],
+            [
+              1792104022,
+              62
+            ],
+            [
+              1792104922,
+              59
+            ],
+            [
+              1792105822,
+              55
+            ],
+            [
+              1792106722,
+              54
+            ],
+            [
+              1792107622,
+              55
+            ],
+            [
+              1792108522,
+              58
+            ],
+            [
+              1792109422,
+              61
+            ],
+            [
+              1792110322,
+              63
+            ],
+            [
+              1792111222,
+              61
+            ],
+            [
+              1792112122,
+              55
+            ],
+            [
+              1792113022,
+              47
+            ],
+            [
+              1792113922,
+              39
+            ],
+            [
+              1792114822,
+              33
+            ],
+            [
+              1792115722,
+              31
+            ],
+            [
+              1792116622,
+              33
+            ],
+            [
+              1792117522,
+              37
+            ],
+            [
+              1792118422,
+              41
+            ],
+            [
+              1792119322,
+              43
+            ],
+            [
+              1792120222,
+              43
+            ],
+            [
+              1792121122,
+              40
+            ],
+            [
+              1792122022,
+              37
+            ],
+            [
+              1792122922,
+              37
+            ],
+            [
+              1792123822,
+              40
+            ],
+            [
+              1792124722,
+              47
+            ],
+            [
+              1792125622,
+              57
+            ],
+            [
+              1792126522,
+              67
+            ],
+            [
+              1792127422,
+              74
+            ],
+            [
+              1792128322,
+              76
+            ],
+            [
+              1792129222,
+              71
+            ],
+            [
+              1792130122,
+              62
+            ],
+            [
+              1792131022,
+              51
+            ],
+            [
+              1792131922,
+              42
+            ],
+            [
+              1792132822,
+              37
+            ],
+            [
+              1792133722,
+              37
+            ],
+            [
+              1792134622,
+              41
+            ],
+            [
+              1792135522,
+              46
+            ],
+            [
+              1792136422,
+              50
+            ],
+            [
+              1792137322,
+              50
+            ],
+            [
+              1792138222,
+              45
+            ],
+            [
+              1792139122,
+              37
+            ],
+            [
+              1792140022,
+              30
+            ],
+            [
+              1792140922,
+              25
+            ],
+            [
+              1792141822,
+              26
+            ],
+            [
+              1792142722,
+              32
+            ],
+            [
+              1792143622,
+              42
+            ],
+            [
+              1792144522,
+              53
+            ],
+            [
+              1792145422,
+              62
+            ],
+            [
+              1792146322,
+              67
+            ],
+            [
+              1792147222,
+              67
+            ],
+            [
+              1792148122,
+              64
+            ],
+            [
+              1792149022,
+              59
+            ],
+            [
+              1792149922,
+              55
+            ],
+            [
+              1792150822,
+              54
+            ],
+            [
+              1792151722,
+              54
+            ],
+            [
+              1792152622,
+              56
+            ],
+            [
+              1792153522,
+              57
+            ],
+            [
+              1792154422,
+              55
+            ],
+            [
+              1792155322,
+              50
+            ],
+            [
+              1792156222,
+              42
+            ],
+            [
+              1792157122,
+              35
+            ],
+            [
+              1792158022,
+              29
+            ],
+            [
+              1792158922,
+              28
+            ],
+            [
+              1792159822,
+              30
+            ],
+            [
+              1792160722,
+              36
+            ],
+            [
+              1792161622,
+              42
+            ],
+            [
+              1792162522,
+              47
+            ],
+            [
+              1792163422,
+              49
+            ],
+            [
+              1792164322,
+              48
+            ],
+            [
+              1792165222,
+              45
+            ],
+            [
+              1792166122,
+              43
+            ],
+            [
+              1792167022,
+              44
+            ],
+            [
+              1792167922,
+              49
+            ],
+            [
+              1792168822,
+              57
+            ],
+            [
+              1792169722,
+              67
+            ],
+            [
+              1792170622,
+              73
+            ],
+            [
+              1792171522,
+              75
+            ],
+            [
+              1792172422,
+              71
+            ],
+            [
+              1792173322,
+              62
+            ],
+            [
+              1792174222,
+              50
+            ],
+            [
+              1792175122,
+              38
+            ],
+            [
+              1792176022,
+              31
+            ],
+            [
+              1792176922,
+              29
+            ],
+            [
+              1792177822,
+              33
+            ],
+            [
+              1792178722,
+              39
+            ],
+            [
+              1792179622,
+              45
+            ],
+            [
+              1792180522,
+              48
+            ],
+            [
+              1792181422,
+              47
+            ],
+            [
+              1792182322,
+              42
+            ],
+            [
+              1792183222,
+              36
+            ],
+            [
+              1792184122,
+              32
+            ],
+            [
+              1792185022,
+              32
+            ],
+            [
+              1792185922,
+              37
+            ],
+            [
+              1792186822,
+              46
+            ],
+            [
+              1792187722,
+              56
+            ],
+            [
+              1792188622,
+              65
+            ]
+          ]
+        ],
+        [
+          "luna",
+          [
+            [
+              1792102222,
+              33
+            ],
+            [
+              1792103122,
+              35
+            ],
+            [
+              1792104022,
+              35
+            ],
+            [
+              1792104922,
+              33
+            ],
+            [
+              1792105822,
+              31
+            ],
+            [
+              1792106722,
+              30
+            ],
+            [
+              1792107622,
+              31
+            ],
+            [
+              1792108522,
+              33
+            ],
+            [
+              1792109422,
+              34
+            ],
+            [
+              1792110322,
+              35
+            ],
+            [
+              1792111222,
+              34
+            ],
+            [
+              1792112122,
+              31
+            ],
+            [
+              1792113022,
+              26
+            ],
+            [
+              1792113922,
+              22
+            ],
+            [
+              1792114822,
+              19
+            ],
+            [
+              1792115722,
+              17
+            ],
+            [
+              1792116622,
+              18
+            ],
+            [
+              1792117522,
+              21
+            ],
+            [
+              1792118422,
+              23
+            ],
+            [
+              1792119322,
+              24
+            ],
+            [
+              1792120222,
+              24
+            ],
+            [
+              1792121122,
+              23
+            ],
+            [
+              1792122022,
+              21
+            ],
+            [
+              1792122922,
+              21
+            ],
+            [
+              1792123822,
+              22
+            ],
+            [
+              1792124722,
+              26
+            ],
+            [
+              1792125622,
+              32
+            ],
+            [
+              1792126522,
+              38
+            ],
+            [
+              1792127422,
+              42
+            ],
+            [
+              1792128322,
+              43
+            ],
+            [
+              1792129222,
+              40
+            ],
+            [
+              1792130122,
+              35
+            ],
+            [
+              1792131022,
+              29
+            ],
+            [
+              1792131922,
+              24
+            ],
+            [
+              1792132822,
+              21
+            ],
+            [
+              1792133722,
+              21
+            ],
+            [
+              1792134622,
+              23
+            ],
+            [
+              1792135522,
+              26
+            ],
+            [
+              1792136422,
+              28
+            ],
+            [
+              1792137322,
+              28
+            ],
+            [
+              1792138222,
+              25
+            ],
+            [
+              1792139122,
+              21
+            ],
+            [
+              1792140022,
+              17
+            ],
+            [
+              1792140922,
+              14
+            ],
+            [
+              1792141822,
+              15
+            ],
+            [
+              1792142722,
+              18
+            ],
+            [
+              1792143622,
+              24
+            ],
+            [
+              1792144522,
+              30
+            ],
+            [
+              1792145422,
+              35
+            ],
+            [
+              1792146322,
+              38
+            ],
+            [
+              1792147222,
+              38
+            ],
+            [
+              1792148122,
+              36
+            ],
+            [
+              1792149022,
+              33
+            ],
+            [
+              1792149922,
+              31
+            ],
+            [
+              1792150822,
+              30
+            ],
+            [
+              1792151722,
+              31
+            ],
+            [
+              1792152622,
+              32
+            ],
+            [
+              1792153522,
+              32
+            ],
+            [
+              1792154422,
+              31
+            ],
+            [
+              1792155322,
+              28
+            ],
+            [
+              1792156222,
+              24
+            ],
+            [
+              1792157122,
+              19
+            ],
+            [
+              1792158022,
+              16
+            ],
+            [
+              1792158922,
+              15
+            ],
+            [
+              1792159822,
+              17
+            ],
+            [
+              1792160722,
+              20
+            ],
+            [
+              1792161622,
+              24
+            ],
+            [
+              1792162522,
+              27
+            ],
+            [
+              1792163422,
+              28
+            ],
+            [
+              1792164322,
+              27
+            ],
+            [
+              1792165222,
+              25
+            ],
+            [
+              1792166122,
+              24
+            ],
+            [
+              1792167022,
+              25
+            ],
+            [
+              1792167922,
+              28
+            ],
+            [
+              1792168822,
+              32
+            ],
+            [
+              1792169722,
+              37
+            ],
+            [
+              1792170622,
+              41
+            ],
+            [
+              1792171522,
+              42
+            ],
+            [
+              1792172422,
+              40
+            ],
+            [
+              1792173322,
+              35
+            ],
+            [
+              1792174222,
+              28
+            ],
+            [
+              1792175122,
+              22
+            ],
+            [
+              1792176022,
+              17
+            ],
+            [
+              1792176922,
+              16
+            ],
+            [
+              1792177822,
+              18
+            ],
+            [
+              1792178722,
+              22
+            ],
+            [
+              1792179622,
+              25
+            ],
+            [
+              1792180522,
+              27
+            ],
+            [
+              1792181422,
+              26
+            ],
+            [
+              1792182322,
+              24
+            ],
+            [
+              1792183222,
+              20
+            ],
+            [
+              1792184122,
+              18
+            ],
+            [
+              1792185022,
+              18
+            ],
+            [
+              1792185922,
+              21
+            ],
+            [
+              1792186822,
+              26
+            ],
+            [
+              1792187722,
+              32
+            ],
+            [
+              1792188622,
+              37
+            ]
+          ]
+        ]
+      ],
+      "memory": [
+        [
+          "atlas",
+          [
+            [
+              1792102222,
+              81
+            ],
+            [
+              1792103122,
+              86
+            ],
+            [
+              1792104022,
+              85
+            ],
+            [
+              1792104922,
+              81
+            ],
+            [
+              1792105822,
+              76
+            ],
+            [
+              1792106722,
+              74
+            ],
+            [
+              1792107622,
+              75
+            ],
+            [
+              1792108522,
+              80
+            ],
+            [
+              1792109422,
+              84
+            ],
+            [
+              1792110322,
+              86
+            ],
+            [
+              1792111222,
+              83
+            ],
+            [
+              1792112122,
+              75
+            ],
+            [
+              1792113022,
+              64
+            ],
+            [
+              1792113922,
+              53
+            ],
+            [
+              1792114822,
+              45
+            ],
+            [
+              1792115722,
+              43
+            ],
+            [
+              1792116622,
+              45
+            ],
+            [
+              1792117522,
+              51
+            ],
+            [
+              1792118422,
+              57
+            ],
+            [
+              1792119322,
+              60
+            ],
+            [
+              1792120222,
+              59
+            ],
+            [
+              1792121122,
+              56
+            ],
+            [
+              1792122022,
+              51
+            ],
+            [
+              1792122922,
+              50
+            ],
+            [
+              1792123822,
+              54
+            ],
+            [
+              1792124722,
+              65
+            ],
+            [
+              1792125622,
+              78
+            ],
+            [
+              1792126522,
+              92
+            ],
+            [
+              1792127422,
+              102
+            ],
+            [
+              1792128322,
+              104
+            ],
+            [
+              1792129222,
+              98
+            ],
+            [
+              1792130122,
+              85
+            ],
+            [
+              1792131022,
+              70
+            ],
+            [
+              1792131922,
+              58
+            ],
+            [
+              1792132822,
+              51
+            ],
+            [
+              1792133722,
+              51
+            ],
+            [
+              1792134622,
+              56
+            ],
+            [
+              1792135522,
+              64
+            ],
+            [
+              1792136422,
+              69
+            ],
+            [
+              1792137322,
+              68
+            ],
+            [
+              1792138222,
+              62
+            ],
+            [
+              1792139122,
+              51
+            ],
+            [
+              1792140022,
+              41
+            ],
+            [
+              1792140922,
+              35
+            ],
+            [
+              1792141822,
+              36
+            ],
+            [
+              1792142722,
+              44
+            ],
+            [
+              1792143622,
+              58
+            ],
+            [
+              1792144522,
+              73
+            ],
+            [
+              1792145422,
+              86
+            ],
+            [
+              1792146322,
+              92
+            ],
+            [
+              1792147222,
+              93
+            ],
+            [
+              1792148122,
+              88
+            ],
+            [
+              1792149022,
+              81
+            ],
+            [
+              1792149922,
+              76
+            ],
+            [
+              1792150822,
+              74
+            ],
+            [
+              1792151722,
+              75
+            ],
+            [
+              1792152622,
+              77
+            ],
+            [
+              1792153522,
+              78
+            ],
+            [
+              1792154422,
+              76
+            ],
+            [
+              1792155322,
+              68
+            ],
+            [
+              1792156222,
+              58
+            ],
+            [
+              1792157122,
+              48
+            ],
+            [
+              1792158022,
+              40
+            ],
+            [
+              1792158922,
+              38
+            ],
+            [
+              1792159822,
+              42
+            ],
+            [
+              1792160722,
+              49
+            ],
+            [
+              1792161622,
+              58
+            ],
+            [
+              1792162522,
+              65
+            ],
+            [
+              1792163422,
+              68
+            ],
+            [
+              1792164322,
+              66
+            ],
+            [
+              1792165222,
+              62
+            ],
+            [
+              1792166122,
+              59
+            ],
+            [
+              1792167022,
+              60
+            ],
+            [
+              1792167922,
+              67
+            ],
+            [
+              1792168822,
+              79
+            ],
+            [
+              1792169722,
+              92
+            ],
+            [
+              1792170622,
+              101
+            ],
+            [
+              1792171522,
+              104
+            ],
+            [
+              1792172422,
+              98
+            ],
+            [
+              1792173322,
+              85
+            ],
+            [
+              1792174222,
+              68
+            ],
+            [
+              1792175122,
+              53
+            ],
+            [
+              1792176022,
+              43
+            ],
+            [
+              1792176922,
+              40
+            ],
+            [
+              1792177822,
+              45
+            ],
+            [
+              1792178722,
+              53
+            ],
+            [
+              1792179622,
+              62
+            ],
+            [
+              1792180522,
+              66
+            ],
+            [
+              1792181422,
+              64
+            ],
+            [
+              1792182322,
+              58
+            ],
+            [
+              1792183222,
+              49
+            ],
+            [
+              1792184122,
+              44
+            ],
+            [
+              1792185022,
+              43
+            ],
+            [
+              1792185922,
+              50
+            ],
+            [
+              1792186822,
+              63
+            ],
+            [
+              1792187722,
+              77
+            ],
+            [
+              1792188622,
+              90
+            ]
+          ]
+        ],
+        [
+          "nova",
+          [
+            [
+              1792102222,
+              62
+            ],
+            [
+              1792103122,
+              66
+            ],
+            [
+              1792104022,
+              66
+            ],
+            [
+              1792104922,
+              63
+            ],
+            [
+              1792105822,
+              59
+            ],
+            [
+              1792106722,
+              57
+            ],
+            [
+              1792107622,
+              58
+            ],
+            [
+              1792108522,
+              62
+            ],
+            [
+              1792109422,
+              65
+            ],
+            [
+              1792110322,
+              67
+            ],
+            [
+              1792111222,
+              64
+            ],
+            [
+              1792112122,
+              58
+            ],
+            [
+              1792113022,
+              50
+            ],
+            [
+              1792113922,
+              41
+            ],
+            [
+              1792114822,
+              35
+            ],
+            [
+              1792115722,
+              33
+            ],
+            [
+              1792116622,
+              35
+            ],
+            [
+              1792117522,
+              39
+            ],
+            [
+              1792118422,
+              44
+            ],
+            [
+              1792119322,
+              46
+            ],
+            [
+              1792120222,
+              46
+            ],
+            [
+              1792121122,
+              43
+            ],
+            [
+              1792122022,
+              40
+            ],
+            [
+              1792122922,
+              39
+            ],
+            [
+              1792123822,
+              42
+            ],
+            [
+              1792124722,
+              50
+            ],
+            [
+              1792125622,
+              61
+            ],
+            [
+              1792126522,
+              71
+            ],
+            [
+              1792127422,
+              79
+            ],
+            [
+              1792128322,
+              81
+            ],
+            [
+              1792129222,
+              76
+            ],
+            [
+              1792130122,
+              66
+            ],
+            [
+              1792131022,
+              54
+            ],
+            [
+              1792131922,
+              44
+            ],
+            [
+              1792132822,
+              39
+            ],
+            [
+              1792133722,
+              39
+            ],
+            [
+              1792134622,
+              44
+            ],
+            [
+              1792135522,
+              49
+            ],
+            [
+              1792136422,
+              53
+            ],
+            [
+              1792137322,
+              53
+            ],
+            [
+              1792138222,
+              48
+            ],
+            [
+              1792139122,
+              40
+            ],
+            [
+              1792140022,
+              32
+            ],
+            [
+              1792140922,
+              27
+            ],
+            [
+              1792141822,
+              28
+            ],
+            [
+              1792142722,
+              34
+            ],
+            [
+              1792143622,
+              45
+            ],
+            [
+              1792144522,
+              57
+            ],
+            [
+              1792145422,
+              66
+            ],
+            [
+              1792146322,
+              71
+            ],
+            [
+              1792147222,
+              72
+            ],
+            [
+              1792148122,
+              68
+            ],
+            [
+              1792149022,
+              63
+            ],
+            [
+              1792149922,
+              58
+            ],
+            [
+              1792150822,
+              57
+            ],
+            [
+              1792151722,
+              58
+            ],
+            [
+              1792152622,
+              60
+            ],
+            [
+              1792153522,
+              60
+            ],
+            [
+              1792154422,
+              58
+            ],
+            [
+              1792155322,
+              53
+            ],
+            [
+              1792156222,
+              45
+            ],
+            [
+              1792157122,
+              37
+            ],
+            [
+              1792158022,
+              31
+            ],
+            [
+              1792158922,
+              29
+            ],
+            [
+              1792159822,
+              32
+            ],
+            [
+              1792160722,
+              38
+            ],
+            [
+              1792161622,
+              45
+            ],
+            [
+              1792162522,
+              50
+            ],
+            [
+              1792163422,
+              52
+            ],
+            [
+              1792164322,
+              51
+            ],
+            [
+              1792165222,
+              48
+            ],
+            [
+              1792166122,
+              46
+            ],
+            [
+              1792167022,
+              47
+            ],
+            [
+              1792167922,
+              52
+            ],
+            [
+              1792168822,
+              61
+            ],
+            [
+              1792169722,
+              71
+            ],
+            [
+              1792170622,
+              78
+            ],
+            [
+              1792171522,
+              80
+            ],
+            [
+              1792172422,
+              76
+            ],
+            [
+              1792173322,
+              66
+            ],
+            [
+              1792174222,
+              53
+            ],
+            [
+              1792175122,
+              41
+            ],
+            [
+              1792176022,
+              33
+            ],
+            [
+              1792176922,
+              31
+            ],
+            [
+              1792177822,
+              35
+            ],
+            [
+              1792178722,
+              41
+            ],
+            [
+              1792179622,
+              48
+            ],
+            [
+              1792180522,
+              51
+            ],
+            [
+              1792181422,
+              49
+            ],
+            [
+              1792182322,
+              44
+            ],
+            [
+              1792183222,
+              38
+            ],
+            [
+              1792184122,
+              34
+            ],
+            [
+              1792185022,
+              34
+            ],
+            [
+              1792185922,
+              39
+            ],
+            [
+              1792186822,
+              48
+            ],
+            [
+              1792187722,
+              60
+            ],
+            [
+              1792188622,
+              69
+            ]
+          ]
+        ],
+        [
+          "echo",
+          [
+            [
+              1792102222,
+              40
+            ],
+            [
+              1792103122,
+              43
+            ],
+            [
+              1792104022,
+              43
+            ],
+            [
+              1792104922,
+              40
+            ],
+            [
+              1792105822,
+              38
+            ],
+            [
+              1792106722,
+              37
+            ],
+            [
+              1792107622,
+              38
+            ],
+            [
+              1792108522,
+              40
+            ],
+            [
+              1792109422,
+              42
+            ],
+            [
+              1792110322,
+              43
+            ],
+            [
+              1792111222,
+              42
+            ],
+            [
+              1792112122,
+              38
+            ],
+            [
+              1792113022,
+              32
+            ],
+            [
+              1792113922,
+              27
+            ],
+            [
+              1792114822,
+              23
+            ],
+            [
+              1792115722,
+              21
+            ],
+            [
+              1792116622,
+              22
+            ],
+            [
+              1792117522,
+              25
+            ],
+            [
+              1792118422,
+              28
+            ],
+            [
+              1792119322,
+              30
+            ],
+            [
+              1792120222,
+              30
+            ],
+            [
+              1792121122,
+              28
+            ],
+            [
+              1792122022,
+              26
+            ],
+            [
+              1792122922,
+              25
+            ],
+            [
+              1792123822,
+              27
+            ],
+            [
+              1792124722,
+              32
+            ],
+            [
+              1792125622,
+              39
+            ],
+            [
+              1792126522,
+              46
+            ],
+            [
+              1792127422,
+              51
+            ],
+            [
+              1792128322,
+              52
+            ],
+            [
+              1792129222,
+              49
+            ],
+            [
+              1792130122,
+              43
+            ],
+            [
+              1792131022,
+              35
+            ],
+            [
+              1792131922,
+              29
+            ],
+            [
+              1792132822,
+              25
+            ],
+            [
+              1792133722,
+              25
+            ],
+            [
+              1792134622,
+              28
+            ],
+            [
+              1792135522,
+              32
+            ],
+            [
+              1792136422,
+              34
+            ],
+            [
+              1792137322,
+              34
+            ],
+            [
+              1792138222,
+              31
+            ],
+            [
+              1792139122,
+              26
+            ],
+            [
+              1792140022,
+              20
+            ],
+            [
+              1792140922,
+              17
+            ],
+            [
+              1792141822,
+              18
+            ],
+            [
+              1792142722,
+              22
+            ],
+            [
+              1792143622,
+              29
+            ],
+            [
+              1792144522,
+              37
+            ],
+            [
+              1792145422,
+              43
+            ],
+            [
+              1792146322,
+              46
+            ],
+            [
+              1792147222,
+              46
+            ],
+            [
+              1792148122,
+              44
+            ],
+            [
+              1792149022,
+              41
+            ],
+            [
+              1792149922,
+              38
+            ],
+            [
+              1792150822,
+              37
+            ],
+            [
+              1792151722,
+              37
+            ],
+            [
+              1792152622,
+              39
+            ],
+            [
+              1792153522,
+              39
+            ],
+            [
+              1792154422,
+              38
+            ],
+            [
+              1792155322,
+              34
+            ],
+            [
+              1792156222,
+              29
+            ],
+            [
+              1792157122,
+              24
+            ],
+            [
+              1792158022,
+              20
+            ],
+            [
+              1792158922,
+              19
+            ],
+            [
+              1792159822,
+              21
+            ],
+            [
+              1792160722,
+              25
+            ],
+            [
+              1792161622,
+              29
+            ],
+            [
+              1792162522,
+              33
+            ],
+            [
+              1792163422,
+              34
+            ],
+            [
+              1792164322,
+              33
+            ],
+            [
+              1792165222,
+              31
+            ],
+            [
+              1792166122,
+              30
+            ],
+            [
+              1792167022,
+              30
+            ],
+            [
+              1792167922,
+              34
+            ],
+            [
+              1792168822,
+              39
+            ],
+            [
+              1792169722,
+              46
+            ],
+            [
+              1792170622,
+              51
+            ],
+            [
+              1792171522,
+              52
+            ],
+            [
+              1792172422,
+              49
+            ],
+            [
+              1792173322,
+              43
+            ],
+            [
+              1792174222,
+              34
+            ],
+            [
+              1792175122,
+              26
+            ],
+            [
+              1792176022,
+              21
+            ],
+            [
+              1792176922,
+              20
+            ],
+            [
+              1792177822,
+              22
+            ],
+            [
+              1792178722,
+              27
+            ],
+            [
+              1792179622,
+              31
+            ],
+            [
+              1792180522,
+              33
+            ],
+            [
+              1792181422,
+              32
+            ],
+            [
+              1792182322,
+              29
+            ],
+            [
+              1792183222,
+              25
+            ],
+            [
+              1792184122,
+              22
+            ],
+            [
+              1792185022,
+              22
+            ],
+            [
+              1792185922,
+              25
+            ],
+            [
+              1792186822,
+              31
+            ],
+            [
+              1792187722,
+              39
+            ],
+            [
+              1792188622,
+              45
+            ]
+          ]
+        ],
+        [
+          "luna",
+          [
+            [
+              1792102222,
+              70
+            ],
+            [
+              1792103122,
+              74
+            ],
+            [
+              1792104022,
+              74
+            ],
+            [
+              1792104922,
+              70
+            ],
+            [
+              1792105822,
+              66
+            ],
+            [
+              1792106722,
+              64
+            ],
+            [
+              1792107622,
+              65
+            ],
+            [
+              1792108522,
+              69
+            ],
+            [
+              1792109422,
+              73
+            ],
+            [
+              1792110322,
+              74
+            ],
+            [
+              1792111222,
+              72
+            ],
+            [
+              1792112122,
+              65
+            ],
+            [
+              1792113022,
+              56
+            ],
+            [
+              1792113922,
+              46
+            ],
+            [
+              1792114822,
+              39
+            ],
+            [
+              1792115722,
+              37
+            ],
+            [
+              1792116622,
+              39
+            ],
+            [
+              1792117522,
+              44
+            ],
+            [
+              1792118422,
+              49
+            ],
+            [
+              1792119322,
+              52
+            ],
+            [
+              1792120222,
+              51
+            ],
+            [
+              1792121122,
+              48
+            ],
+            [
+              1792122022,
+              44
+            ],
+            [
+              1792122922,
+              43
+            ],
+            [
+              1792123822,
+              47
+            ],
+            [
+              1792124722,
+              56
+            ],
+            [
+              1792125622,
+              68
+            ],
+            [
+              1792126522,
+              80
+            ],
+            [
+              1792127422,
+              88
+            ],
+            [
+              1792128322,
+              90
+            ],
+            [
+              1792129222,
+              85
+            ],
+            [
+              1792130122,
+              74
+            ],
+            [
+              1792131022,
+              61
+            ],
+            [
+              1792131922,
+              50
+            ],
+            [
+              1792132822,
+              44
+            ],
+            [
+              1792133722,
+              44
+            ],
+            [
+              1792134622,
+              49
+            ],
+            [
+              1792135522,
+              55
+            ],
+            [
+              1792136422,
+              59
+            ],
+            [
+              1792137322,
+              59
+            ],
+            [
+              1792138222,
+              53
+            ],
+            [
+              1792139122,
+              44
+            ],
+            [
+              1792140022,
+              35
+            ],
+            [
+              1792140922,
+              30
+            ],
+            [
+              1792141822,
+              31
+            ],
+            [
+              1792142722,
+              38
+            ],
+            [
+              1792143622,
+              50
+            ],
+            [
+              1792144522,
+              63
+            ],
+            [
+              1792145422,
+              74
+            ],
+            [
+              1792146322,
+              80
+            ],
+            [
+              1792147222,
+              80
+            ],
+            [
+              1792148122,
+              76
+            ],
+            [
+              1792149022,
+              70
+            ],
+            [
+              1792149922,
+              65
+            ],
+            [
+              1792150822,
+              64
+            ],
+            [
+              1792151722,
+              65
+            ],
+            [
+              1792152622,
+              67
+            ],
+            [
+              1792153522,
+              68
+            ],
+            [
+              1792154422,
+              65
+            ],
+            [
+              1792155322,
+              59
+            ],
+            [
+              1792156222,
+              50
+            ],
+            [
+              1792157122,
+              41
+            ],
+            [
+              1792158022,
+              35
+            ],
+            [
+              1792158922,
+              33
+            ],
+            [
+              1792159822,
+              36
+            ],
+            [
+              1792160722,
+              43
+            ],
+            [
+              1792161622,
+              50
+            ],
+            [
+              1792162522,
+              56
+            ],
+            [
+              1792163422,
+              58
+            ],
+            [
+              1792164322,
+              57
+            ],
+            [
+              1792165222,
+              53
+            ],
+            [
+              1792166122,
+              51
+            ],
+            [
+              1792167022,
+              52
+            ],
+            [
+              1792167922,
+              58
+            ],
+            [
+              1792168822,
+              68
+            ],
+            [
+              1792169722,
+              79
+            ],
+            [
+              1792170622,
+              87
+            ],
+            [
+              1792171522,
+              90
+            ],
+            [
+              1792172422,
+              85
+            ],
+            [
+              1792173322,
+              73
+            ],
+            [
+              1792174222,
+              59
+            ],
+            [
+              1792175122,
+              46
+            ],
+            [
+              1792176022,
+              37
+            ],
+            [
+              1792176922,
+              35
+            ],
+            [
+              1792177822,
+              39
+            ],
+            [
+              1792178722,
+              46
+            ],
+            [
+              1792179622,
+              53
+            ],
+            [
+              1792180522,
+              57
+            ],
+            [
+              1792181422,
+              55
+            ],
+            [
+              1792182322,
+              50
+            ],
+            [
+              1792183222,
+              43
+            ],
+            [
+              1792184122,
+              38
+            ],
+            [
+              1792185022,
+              37
+            ],
+            [
+              1792185922,
+              43
+            ],
+            [
+              1792186822,
+              54
+            ],
+            [
+              1792187722,
+              67
+            ],
+            [
+              1792188622,
+              77
+            ]
+          ]
+        ]
+      ],
+      "uptime": [
+        [
+          "atlas",
+          3100000
+        ],
+        [
+          "nova",
+          3100000
+        ],
+        [
+          "echo",
+          3100000
+        ],
+        [
+          "luna",
+          3100000
+        ]
+      ],
+      "byNode": [
+        [
+          "atlas",
+          0
+        ],
+        [
+          "nova",
+          0
+        ],
+        [
+          "echo",
+          2
+        ],
+        [
+          "luna",
+          0
+        ]
+      ],
+      "pods": [
+        [
+          "atlas",
+          24
+        ],
+        [
+          "nova",
+          31
+        ],
+        [
+          "echo",
+          38
+        ],
+        [
+          "luna",
+          45
+        ]
+      ],
+      "restart": [
+        [
+          "library",
+          "indexer",
+          2
+        ]
+      ]
+    },
+    "capacity": {
+      "nodes": [
+        {
+          "name": "atlas",
+          "used": 150323855360,
+          "total": 549755813888,
+          "available": 399431958528
+        },
+        {
+          "name": "nova",
+          "used": 201863462912,
+          "total": 549755813888,
+          "available": 347892350976
+        },
+        {
+          "name": "echo",
+          "used": 253403070464,
+          "total": 549755813888,
+          "available": 296352743424
+        },
+        {
+          "name": "luna",
+          "used": 304942678016,
+          "total": 549755813888,
+          "available": 244813135872
+        }
+      ],
+      "nas": [
+        {
+          "name": "Volume 1",
+          "used": 5476083302400,
+          "total": 8796093022208,
+          "available": 3320009719808
+        },
+        {
+          "name": "Volume 2",
+          "used": 2909840343040,
+          "total": 8796093022208,
+          "available": 5886252679168
+        }
+      ]
+    },
+    "storage": [],
+    "ops24": {
+      "bounds": {
+        "start": 1792102222,
+        "end": 1792188622,
+        "step": 900
+      },
+      "sites": [
+        [
+          "Field Notes",
+          "2026-10-10",
+          55
+        ],
+        [
+          "Field Notes",
+          "2026-10-11",
+          47
+        ],
+        [
+          "Field Notes",
+          "2026-10-12",
+          70
+        ],
+        [
+          "Field Notes",
+          "2026-10-13",
+          34
+        ],
+        [
+          "Field Notes",
+          "2026-10-14",
+          81
+        ],
+        [
+          "Field Notes",
+          "2026-10-15",
+          26
+        ],
+        [
+          "Field Notes",
+          "2026-10-16",
+          85
+        ],
+        [
+          "Photo Journal",
+          "2026-10-10",
+          73
+        ],
+        [
+          "Photo Journal",
+          "2026-10-11",
+          28
+        ],
+        [
+          "Photo Journal",
+          "2026-10-12",
+          81
+        ],
+        [
+          "Photo Journal",
+          "2026-10-13",
+          23
+        ],
+        [
+          "Photo Journal",
+          "2026-10-14",
+          83
+        ],
+        [
+          "Photo Journal",
+          "2026-10-15",
+          26
+        ],
+        [
+          "Photo Journal",
+          "2026-10-16",
+          76
+        ],
+        [
+          "Reading List",
+          "2026-10-10",
+          81
+        ],
+        [
+          "Reading List",
+          "2026-10-11",
+          21
+        ],
+        [
+          "Reading List",
+          "2026-10-12",
+          79
+        ],
+        [
+          "Reading List",
+          "2026-10-13",
+          27
+        ],
+        [
+          "Reading List",
+          "2026-10-14",
+          70
+        ],
+        [
+          "Reading List",
+          "2026-10-15",
+          39
+        ],
+        [
+          "Reading List",
+          "2026-10-16",
+          56
+        ],
+        [
+          "Lab Notes",
+          "2026-10-10",
+          74
+        ],
+        [
+          "Lab Notes",
+          "2026-10-11",
+          29
+        ],
+        [
+          "Lab Notes",
+          "2026-10-12",
+          63
+        ],
+        [
+          "Lab Notes",
+          "2026-10-13",
+          43
+        ],
+        [
+          "Lab Notes",
+          "2026-10-14",
+          48
+        ],
+        [
+          "Lab Notes",
+          "2026-10-15",
+          58
+        ],
+        [
+          "Lab Notes",
+          "2026-10-16",
+          33
+        ],
+        [
+          "Studio",
+          "2026-10-10",
+          55
+        ],
+        [
+          "Studio",
+          "2026-10-11",
+          47
+        ],
+        [
+          "Studio",
+          "2026-10-12",
+          40
+        ],
+        [
+          "Studio",
+          "2026-10-13",
+          61
+        ],
+        [
+          "Studio",
+          "2026-10-14",
+          26
+        ],
+        [
+          "Studio",
+          "2026-10-15",
+          73
+        ],
+        [
+          "Studio",
+          "2026-10-16",
+          18
+        ],
+        [
+          "Design Log",
+          "2026-10-10",
+          32
+        ],
+        [
+          "Design Log",
+          "2026-10-11",
+          64
+        ],
+        [
+          "Design Log",
+          "2026-10-12",
+          20
+        ],
+        [
+          "Design Log",
+          "2026-10-13",
+          73
+        ],
+        [
+          "Design Log",
+          "2026-10-14",
+          15
+        ],
+        [
+          "Design Log",
+          "2026-10-15",
+          75
+        ],
+        [
+          "Design Log",
+          "2026-10-16",
+          18
+        ],
+        [
+          "Recipes",
+          "2026-10-10",
+          16
+        ],
+        [
+          "Recipes",
+          "2026-10-11",
+          73
+        ],
+        [
+          "Recipes",
+          "2026-10-12",
+          13
+        ],
+        [
+          "Recipes",
+          "2026-10-13",
+          71
+        ],
+        [
+          "Recipes",
+          "2026-10-14",
+          19
+        ],
+        [
+          "Recipes",
+          "2026-10-15",
+          62
+        ],
+        [
+          "Recipes",
+          "2026-10-16",
+          30
+        ],
+        [
+          "Trail Maps",
+          "2026-10-10",
+          12
+        ],
+        [
+          "Trail Maps",
+          "2026-10-11",
+          66
+        ],
+        [
+          "Trail Maps",
+          "2026-10-12",
+          21
+        ],
+        [
+          "Trail Maps",
+          "2026-10-13",
+          55
+        ],
+        [
+          "Trail Maps",
+          "2026-10-14",
+          34
+        ],
+        [
+          "Trail Maps",
+          "2026-10-15",
+          40
+        ],
+        [
+          "Trail Maps",
+          "2026-10-16",
+          49
+        ],
+        [
+          "Radio",
+          "2026-10-10",
+          23
+        ],
+        [
+          "Radio",
+          "2026-10-11",
+          48
+        ],
+        [
+          "Radio",
+          "2026-10-12",
+          38
+        ],
+        [
+          "Radio",
+          "2026-10-13",
+          32
+        ],
+        [
+          "Radio",
+          "2026-10-14",
+          53
+        ],
+        [
+          "Radio",
+          "2026-10-15",
+          19
+        ],
+        [
+          "Radio",
+          "2026-10-16",
+          64
+        ],
+        [
+          "Journal",
+          "2026-10-10",
+          42
+        ],
+        [
+          "Journal",
+          "2026-10-11",
+          25
+        ],
+        [
+          "Journal",
+          "2026-10-12",
+          56
+        ],
+        [
+          "Journal",
+          "2026-10-13",
+          13
+        ],
+        [
+          "Journal",
+          "2026-10-14",
+          65
+        ],
+        [
+          "Journal",
+          "2026-10-15",
+          7
+        ],
+        [
+          "Journal",
+          "2026-10-16",
+          67
+        ],
+        [
+          "Books",
+          "2026-10-10",
+          58
+        ],
+        [
+          "Books",
+          "2026-10-11",
+          8
+        ],
+        [
+          "Books",
+          "2026-10-12",
+          65
+        ],
+        [
+          "Books",
+          "2026-10-13",
+          5
+        ],
+        [
+          "Books",
+          "2026-10-14",
+          63
+        ],
+        [
+          "Books",
+          "2026-10-15",
+          10
+        ],
+        [
+          "Books",
+          "2026-10-16",
+          54
+        ],
+        [
+          "Archive",
+          "2026-10-10",
+          63
+        ],
+        [
+          "Archive",
+          "2026-10-11",
+          4
+        ],
+        [
+          "Archive",
+          "2026-10-12",
+          59
+        ],
+        [
+          "Archive",
+          "2026-10-13",
+          12
+        ],
+        [
+          "Archive",
+          "2026-10-14",
+          48
+        ],
+        [
+          "Archive",
+          "2026-10-15",
+          26
+        ],
+        [
+          "Archive",
+          "2026-10-16",
+          33
+        ]
+      ],
+      "build": [
+        [
+          "success",
+          1
+        ]
+      ],
+      "last": [
+        [
+          1792187622
+        ]
+      ],
+      "age": [
+        [
+          320
+        ]
+      ],
+      "workers": [
+        [
+          "index",
+          "blocked",
+          0
+        ]
+      ],
+      "runners": [
+        [
+          "index",
+          "stale",
+          0
+        ]
+      ],
+      "jobs": [
+        [
+          "Index",
+          "running",
+          3
+        ],
+        [
+          "Archive",
+          "waiting",
+          8
+        ]
+      ],
+      "backlog": [
+        [
+          [
+            [
+              1792102222,
+              13
+            ],
+            [
+              1792103122,
+              14
+            ],
+            [
+              1792104022,
+              14
+            ],
+            [
+              1792104922,
+              13
+            ],
+            [
+              1792105822,
+              13
+            ],
+            [
+              1792106722,
+              12
+            ],
+            [
+              1792107622,
+              13
+            ],
+            [
+              1792108522,
+              13
+            ],
+            [
+              1792109422,
+              14
+            ],
+            [
+              1792110322,
+              14
+            ],
+            [
+              1792111222,
+              14
+            ],
+            [
+              1792112122,
+              13
+            ],
+            [
+              1792113022,
+              11
+            ],
+            [
+              1792113922,
+              9
+            ],
+            [
+              1792114822,
+              8
+            ],
+            [
+              1792115722,
+              7
+            ],
+            [
+              1792116622,
+              7
+            ],
+            [
+              1792117522,
+              8
+            ],
+            [
+              1792118422,
+              9
+            ],
+            [
+              1792119322,
+              10
+            ],
+            [
+              1792120222,
+              10
+            ],
+            [
+              1792121122,
+              9
+            ],
+            [
+              1792122022,
+              9
+            ],
+            [
+              1792122922,
+              8
+            ],
+            [
+              1792123822,
+              9
+            ],
+            [
+              1792124722,
+              11
+            ],
+            [
+              1792125622,
+              13
+            ],
+            [
+              1792126522,
+              15
+            ],
+            [
+              1792127422,
+              17
+            ],
+            [
+              1792128322,
+              17
+            ],
+            [
+              1792129222,
+              16
+            ],
+            [
+              1792130122,
+              14
+            ],
+            [
+              1792131022,
+              12
+            ],
+            [
+              1792131922,
+              10
+            ],
+            [
+              1792132822,
+              8
+            ],
+            [
+              1792133722,
+              8
+            ],
+            [
+              1792134622,
+              9
+            ],
+            [
+              1792135522,
+              11
+            ],
+            [
+              1792136422,
+              11
+            ],
+            [
+              1792137322,
+              11
+            ],
+            [
+              1792138222,
+              10
+            ],
+            [
+              1792139122,
+              9
+            ],
+            [
+              1792140022,
+              7
+            ],
+            [
+              1792140922,
+              6
+            ],
+            [
+              1792141822,
+              6
+            ],
+            [
+              1792142722,
+              7
+            ],
+            [
+              1792143622,
+              10
+            ],
+            [
+              1792144522,
+              12
+            ],
+            [
+              1792145422,
+              14
+            ],
+            [
+              1792146322,
+              15
+            ],
+            [
+              1792147222,
+              15
+            ],
+            [
+              1792148122,
+              15
+            ],
+            [
+              1792149022,
+              14
+            ],
+            [
+              1792149922,
+              13
+            ],
+            [
+              1792150822,
+              12
+            ],
+            [
+              1792151722,
+              12
+            ],
+            [
+              1792152622,
+              13
+            ],
+            [
+              1792153522,
+              13
+            ],
+            [
+              1792154422,
+              13
+            ],
+            [
+              1792155322,
+              11
+            ],
+            [
+              1792156222,
+              10
+            ],
+            [
+              1792157122,
+              8
+            ],
+            [
+              1792158022,
+              7
+            ],
+            [
+              1792158922,
+              6
+            ],
+            [
+              1792159822,
+              7
+            ],
+            [
+              1792160722,
+              8
+            ],
+            [
+              1792161622,
+              10
+            ],
+            [
+              1792162522,
+              11
+            ],
+            [
+              1792163422,
+              11
+            ],
+            [
+              1792164322,
+              11
+            ],
+            [
+              1792165222,
+              10
+            ],
+            [
+              1792166122,
+              10
+            ],
+            [
+              1792167022,
+              10
+            ],
+            [
+              1792167922,
+              11
+            ],
+            [
+              1792168822,
+              13
+            ],
+            [
+              1792169722,
+              15
+            ],
+            [
+              1792170622,
+              17
+            ],
+            [
+              1792171522,
+              17
+            ],
+            [
+              1792172422,
+              16
+            ],
+            [
+              1792173322,
+              14
+            ],
+            [
+              1792174222,
+              11
+            ],
+            [
+              1792175122,
+              9
+            ],
+            [
+              1792176022,
+              7
+            ],
+            [
+              1792176922,
+              7
+            ],
+            [
+              1792177822,
+              7
+            ],
+            [
+              1792178722,
+              9
+            ],
+            [
+              1792179622,
+              10
+            ],
+            [
+              1792180522,
+              11
+            ],
+            [
+              1792181422,
+              11
+            ],
+            [
+              1792182322,
+              10
+            ],
+            [
+              1792183222,
+              8
+            ],
+            [
+              1792184122,
+              7
+            ],
+            [
+              1792185022,
+              7
+            ],
+            [
+              1792185922,
+              8
+            ],
+            [
+              1792186822,
+              10
+            ],
+            [
+              1792187722,
+              13
+            ],
+            [
+              1792188622,
+              15
+            ]
+          ]
+        ]
+      ]
+    },
+    "map24": {
+      "firewall": {
+        "points": [
+          [
+            51,
+            -0.1,
+            "London",
+            "GB",
+            "demo",
+            4,
+            false
+          ],
+          [
+            48,
+            2,
+            "Paris",
+            "FR",
+            "demo",
+            9,
+            false
+          ],
+          [
+            19,
+            -99,
+            "Mexico City",
+            "MX",
+            "demo",
+            14,
+            false
+          ],
+          [
+            37,
+            -122,
+            "San Francisco",
+            "US",
+            "demo",
+            19,
+            false
+          ]
+        ],
+        "total": 46
+      },
+      "visits": {
+        "points": [
+          [
+            35,
+            139,
+            "Tokyo",
+            "JP",
+            "demo",
+            4,
+            false
+          ],
+          [
+            -23,
+            -46,
+            "S\u00e3o Paulo",
+            "BR",
+            "demo",
+            9,
+            false
+          ],
+          [
+            -34,
+            18,
+            "Cape Town",
+            "ZA",
+            "demo",
+            14,
+            false
+          ],
+          [
+            41,
+            29,
+            "Istanbul",
+            "TR",
+            "demo",
+            19,
+            false
+          ]
+        ],
+        "total": 46
+      },
+      "crowd": {
+        "points": [
+          [
+            40,
+            -74,
+            "New York",
+            "US",
+            "demo",
+            4,
+            false
+          ],
+          [
+            1,
+            104,
+            "Singapore",
+            "SG",
+            "demo",
+            9,
+            false
+          ],
+          [
+            28,
+            77,
+            "Delhi",
+            "IN",
+            "demo",
+            14,
+            false
+          ],
+          [
+            59,
+            18,
+            "Stockholm",
+            "SE",
+            "demo",
+            19,
+            false
+          ]
+        ],
+        "total": 46
+      }
+    },
+    "waf24": {
+      "points": [
+        [
+          -34,
+          151,
+          "Sydney",
+          "AU",
+          "demo",
+          4,
+          false
+        ],
+        [
+          52,
+          13,
+          "Berlin",
+          "DE",
+          "demo",
+          9,
+          false
+        ],
+        [
+          43,
+          -79,
+          "Toronto",
+          "CA",
+          "demo",
+          14,
+          false
+        ],
+        [
+          25,
+          55,
+          "Dubai",
+          "AE",
+          "demo",
+          19,
+          false
+        ]
+      ],
+      "total": 46
+    },
+    "wan24": {
+      "bounds": {
+        "start": 1792102222,
+        "end": 1792188622,
+        "step": 900
+      },
+      "speed": [
+        [
+          1000
+        ]
+      ],
+      "clients": [
+        [
+          28
+        ]
+      ],
+      "uptime": [
+        [
+          99.98
+        ]
+      ],
+      "receivedropped": [
+        [
+          0
+        ]
+      ],
+      "transmitdropped": [
+        [
+          0
+        ]
+      ],
+      "receiveerrors": [
+        [
+          0
+        ]
+      ],
+      "transmiterrors": [
+        [
+          0
+        ]
+      ]
+    },
+    "nativeWan24": {
+      "at": 1792188622,
+      "step": 900,
+      "rows": [
+        [
+          1792103122,
+          104,
+          12,
+          12,
+          0
+        ],
+        [
+          1792104022,
+          103,
+          14.876553231625218,
+          14.524412954423688,
+          0
+        ],
+        [
+          1792104922,
+          98,
+          17.048825908847377,
+          14.727892280477045,
+          0
+        ],
+        [
+          1792105822,
+          92,
+          17.984969919624326,
+          12.423360024179601,
+          0
+        ],
+        [
+          1792106722,
+          90,
+          17.45578456095409,
+          9.729592514076217,
+          0
+        ],
+        [
+          1792107622,
+          91,
+          15.590832864623739,
+          9.123227176010584,
+          0
+        ],
+        [
+          1792108522,
+          97,
+          12.846720048359202,
+          11.161753505403222,
+          0
+        ],
+        [
+          1792109422,
+          102,
+          9.89530063386228,
+          13.970959796156368,
+          0
+        ],
+        [
+          1792110322,
+          104,
+          7.459185028152431,
+          14.968074739870145,
+          0
+        ],
+        [
+          1792111222,
+          101,
+          6.134819294009418,
+          13.23635545572527,
+          0
+        ],
+        [
+          1792112122,
+          91,
+          6.2464543520211695,
+          10.367936667331891,
+          0
+        ],
+        [
+          1792113022,
+          78,
+          7.766758046577649,
+          9.00002938034789,
+          0
+        ],
+        [
+          1792113922,
+          65,
+          10.323507010806445,
+          10.390281245998695,
+          0
+        ],
+        [
+          1792114822,
+          55,
+          13.290719928526894,
+          13.260501110479922,
+          0
+        ],
+        [
+          1792115722,
+          52,
+          15.941919592312734,
+          14.971822067084611,
+          0
+        ],
+        [
+          1792116622,
+          55,
+          17.627999860648433,
+          13.950863520471351,
+          0
+        ],
+        [
+          1792117522,
+          61,
+          17.93614947974029,
+          11.136290050004805,
+          0
+        ],
+        [
+          1792118422,
+          69,
+          16.79092267574094,
+          9.11580752436133,
+          0
+        ],
+        [
+          1792119322,
+          72,
+          14.47271091145054,
+          9.747038259684972,
+          0
+        ],
+        [
+          1792120222,
+          72,
+          11.549093277229144,
+          12.449631628988858,
+          0
+        ],
+        [
+          1792121122,
+          67,
+          8.735873334663781,
+          14.738835752182883,
+          0
+        ],
+        [
+          1792122022,
+          62,
+          6.7218254401699795,
+          14.509966915608167,
+          0
+        ],
+        [
+          1792122922,
+          61,
+          6.000058760695779,
+          11.97344607212879,
+          0
+        ],
+        [
+          1792123822,
+          66,
+          6.7472869518694285,
+          9.461338787474489,
+          0
+        ],
+        [
+          1792124722,
+          78,
+          8.78056249199739,
+          9.28326491398013,
+          0
+        ],
+        [
+          1792125622,
+          95,
+          11.602068615892795,
+          11.602944749706682,
+          0
+        ],
+        [
+          1792126522,
+          112,
+          14.521002220959845,
+          14.287675351438809,
+          0
+        ],
+        [
+          1792127422,
+          124,
+          16.822706559309726,
+          14.869127785213509,
+          0
+        ],
+        [
+          1792128322,
+          126,
+          17.943644134169222,
+          12.812717364923607,
+          0
+        ],
+        [
+          1792129222,
+          119,
+          17.6093703331481,
+          10.009098347361098,
+          0
+        ],
+        [
+          1792130122,
+          103,
+          15.901727040942701,
+          9.035905127721414,
+          0
+        ],
+        [
+          1792131022,
+          85,
+          13.23880489162678,
+          10.787887064030805,
+          0
+        ],
+        [
+          1792131922,
+          70,
+          10.272580100009609,
+          13.654280043725072,
+          0
+        ],
+        [
+          1792132822,
+          61,
+          7.729287945785262,
+          14.9997355803218,
+          0
+        ],
+        [
+          1792133722,
+          62,
+          6.231615048722659,
+          13.587248058360071,
+          0
+        ],
+        [
+          1792134622,
+          68,
+          6.1462439671910545,
+          10.715451991511546,
+          0
+        ],
+        [
+          1792135522,
+          77,
+          7.494076519369943,
+          9.024663439670652,
+          0
+        ],
+        [
+          1792136422,
+          83,
+          9.945116289182325,
+          10.069385599929001,
+          0
+        ],
+        [
+          1792137322,
+          83,
+          12.899263257977713,
+          12.889105736128156,
+          0
+        ],
+        [
+          1792138222,
+          75,
+          15.633239218317605,
+          14.891386158852264,
+          0
+        ],
+        [
+          1792139122,
+          62,
+          17.477671504365766,
+          14.235339481438047,
+          0
+        ],
+        [
+          1792140022,
+          50,
+          17.980978765672795,
+          11.524131993585874,
+          0
+        ],
+        [
+          1792140922,
+          42,
+          17.019933831216335,
+          9.2504353562531,
+          0
+        ],
+        [
+          1792141822,
+          43,
+          14.829834018565176,
+          9.504675772114204,
+          0
+        ],
+        [
+          1792142722,
+          54,
+          11.946892144257577,
+          12.05310577531624,
+          0
+        ],
+        [
+          1792143622,
+          70,
+          9.076952925236943,
+          14.552710573602354,
+          0
+        ],
+        [
+          1792144522,
+          89,
+          6.922677574948976,
+          14.705365042946427,
+          0
+        ],
+        [
+          1792145422,
+          104,
+          6.011507832123622,
+          12.370719368235672,
+          0
+        ],
+        [
+          1792146322,
+          112,
+          6.566529827960258,
+          9.695236016029,
+          0
+        ],
+        [
+          1792147222,
+          112,
+          8.451854820809254,
+          9.138742041721585,
+          0
+        ],
+        [
+          1792148122,
+          106,
+          11.205889499413361,
+          11.212875438888213,
+          0
+        ],
+        [
+          1792149022,
+          98,
+          14.15435012413301,
+          14.010687527530123,
+          0
+        ],
+        [
+          1792149922,
+          92,
+          16.575350702877618,
+          14.959882776121455,
+          0
+        ],
+        [
+          1792150822,
+          89,
+          17.876145858623502,
+          13.187775450545502,
+          0
+        ],
+        [
+          1792151722,
+          91,
+          17.738255570427018,
+          10.323632853445151,
+          0
+        ],
+        [
+          1792152622,
+          94,
+          16.195440189930586,
+          9.00073447992414,
+          0
+        ],
+        [
+          1792153522,
+          95,
+          13.625434729847214,
+          10.435346993739264,
+          0
+        ],
+        [
+          1792154422,
+          92,
+          10.657466158879222,
+          13.308494265743475,
+          0
+        ],
+        [
+          1792155322,
+          83,
+          8.018196694722196,
+          14.97861794425361,
+          0
+        ],
+        [
+          1792156222,
+          71,
+          6.353811549942279,
+          13.910214021417413,
+          0
+        ],
+        [
+          1792157122,
+          58,
+          6.071810255442829,
+          11.08556813669335,
+          0
+        ],
+        [
+          1792158022,
+          49,
+          7.241236563256289,
+          9.101646689974821,
+          0
+        ],
+        [
+          1792158922,
+          46,
+          9.57577412806161,
+          9.782457910052331,
+          0
+        ],
+        [
+          1792159822,
+          50,
+          12.50384673415048,
+          12.502067100908421,
+          0
+        ],
+        [
+          1792160722,
+          60,
+          15.308560087450143,
+          14.760078114590371,
+          0
+        ],
+        [
+          1792161622,
+          71,
+          17.303222541274984,
+          14.48048603847031,
+          0
+        ],
+        [
+          1792162522,
+          79,
+          17.9994711606436,
+          11.920346537928099,
+          0
+        ],
+        [
+          1792163422,
+          82,
+          17.22684000101506,
+          9.433440063074034,
+          0
+        ],
+        [
+          1792164322,
+          80,
+          15.174496116720142,
+          9.306216957932126,
+          0
+        ],
+        [
+          1792165222,
+          75,
+          12.344924868629548,
+          11.655645558650438,
+          0
+        ],
+        [
+          1792166122,
+          72,
+          9.430903983023093,
+          14.321672044673667,
+          0
+        ],
+        [
+          1792167022,
+          73,
+          7.145887402728561,
+          14.853163959763124,
+          0
+        ],
+        [
+          1792167922,
+          82,
+          6.049326879341305,
+          12.761470088286108,
+          0
+        ],
+        [
+          1792168822,
+          96,
+          6.409698672871767,
+          9.969684129338077,
+          0
+        ],
+        [
+          1792169722,
+          111,
+          8.138771199858002,
+          9.044561218595257,
+          0
+        ],
+        [
+          1792170622,
+          122,
+          10.813207202181227,
+          10.836655093771709,
+          0
+        ],
+        [
+          1792171522,
+          126,
+          13.778211472256313,
+          13.698322910694541,
+          0
+        ],
+        [
+          1792172422,
+          119,
+          16.307847556629866,
+          14.998560475742194,
+          0
+        ],
+        [
+          1792173322,
+          103,
+          17.782772317704527,
+          13.541935367962605,
+          0
+        ],
+        [
+          1792174222,
+          83,
+          17.84187273416987,
+          10.667661993877475,
+          0
+        ],
+        [
+          1792175122,
+          64,
+          16.470678962876093,
+          9.018334038229874,
+          0
+        ],
+        [
+          1792176022,
+          52,
+          14.004907061090524,
+          10.110336017176639,
+          0
+        ],
+        [
+          1792176922,
+          49,
+          11.048263987171746,
+          12.939686347299256,
+          0
+        ],
+        [
+          1792177822,
+          54,
+          8.324639082147183,
+          14.905093383300557,
+          0
+        ],
+        [
+          1792178722,
+          65,
+          6.500870712506197,
+          14.199570960219877,
+          0
+        ],
+        [
+          1792179622,
+          75,
+          6.023480981282436,
+          11.471773140154239,
+          0
+        ],
+        [
+          1792180522,
+          80,
+          7.0093515442284104,
+          9.22962465898782,
+          0
+        ],
+        [
+          1792181422,
+          78,
+          9.217106904097037,
+          9.534546490107532,
+          0
+        ],
+        [
+          1792182322,
+          70,
+          12.106211550632482,
+          12.106194908200981,
+          0
+        ],
+        [
+          1792183222,
+          60,
+          14.969311905315768,
+          14.58020821743736,
+          0
+        ],
+        [
+          1792184122,
+          53,
+          17.10542114720471,
+          14.681989990801673,
+          0
+        ],
+        [
+          1792185022,
+          53,
+          17.99154523447062,
+          12.317962535253471,
+          0
+        ],
+        [
+          1792185922,
+          61,
+          17.410730085892855,
+          9.661601791152586,
+          0
+        ],
+        [
+          1792186822,
+          76,
+          15.505179506479713,
+          9.155153576190159,
+          0
+        ],
+        [
+          1792187722,
+          94,
+          12.741438736471345,
+          11.264244043597037,
+          0
+        ],
+        [
+          1792188622,
+          109,
+          9.796167905194853,
+          14.049785144208363,
+          0
+        ]
+      ]
+    },
+    "link24": {
+      "at": 1792188622,
+      "replies": 3,
+      "dns": true,
+      "count": 1440,
+      "first": 1792102222,
+      "events": 0,
+      "incidents": [],
+      "targets": [
+        {
+          "ip": "192.0.2.1",
+          "latency": 10,
+          "jitter": 1,
+          "loss": 0
+        },
+        {
+          "ip": "192.0.2.2",
+          "latency": 12,
+          "jitter": 1,
+          "loss": 0
+        },
+        {
+          "ip": "192.0.2.3",
+          "latency": 14,
+          "jitter": 1,
+          "loss": 0
+        }
+      ]
+    },
+    "nas24": {
+      "bounds": {
+        "start": 1792102222,
+        "end": 1792188622,
+        "step": 900
+      },
+      "system": [
+        [
+          "systemStatus",
+          "",
+          1
+        ],
+        [
+          "powerStatus",
+          "",
+          1
+        ],
+        [
+          "systemFanStatus",
+          "",
+          1
+        ],
+        [
+          "cpuFanStatus",
+          "",
+          1
+        ],
+        [
+          "temperature",
+          "",
+          36
+        ],
+        [
+          "raidStatus",
+          "Volume 1",
+          1
+        ],
+        [
+          "raidStatus",
+          "Volume 2",
+          1
+        ]
+      ],
+      "used": [
+        [
+          "Volume 1",
+          [
+            [
+              1792102222,
+              5473935818752
+            ],
+            [
+              1792188622,
+              5476083302400
+            ]
+          ]
+        ],
+        [
+          "Volume 2",
+          [
+            [
+              1792102222,
+              2907692859392
+            ],
+            [
+              1792188622,
+              2909840343040
+            ]
+          ]
+        ]
+      ],
+      "link": [
+        [
+          "ifHighSpeed",
+          10000
+        ],
+        [
+          "ifOperStatus",
+          1
+        ]
+      ],
+      "resources": [
+        [
+          "ssCpuIdle",
+          78
+        ],
+        [
+          "memTotalReal",
+          16777216
+        ],
+        [
+          "memAvailReal",
+          6070000
+        ],
+        [
+          "memCached",
+          2000000
+        ],
+        [
+          "memBuffer",
+          400000
+        ]
+      ],
+      "download": [
+        [
+          [
+            [
+              1792102222,
+              73
+            ],
+            [
+              1792103122,
+              78
+            ],
+            [
+              1792104022,
+              77
+            ],
+            [
+              1792104922,
+              74
+            ],
+            [
+              1792105822,
+              69
+            ],
+            [
+              1792106722,
+              67
+            ],
+            [
+              1792107622,
+              69
+            ],
+            [
+              1792108522,
+              72
+            ],
+            [
+              1792109422,
+              77
+            ],
+            [
+              1792110322,
+              78
+            ],
+            [
+              1792111222,
+              76
+            ],
+            [
+              1792112122,
+              69
+            ],
+            [
+              1792113022,
+              59
+            ],
+            [
+              1792113922,
+              48
+            ],
+            [
+              1792114822,
+              41
+            ],
+            [
+              1792115722,
+              39
+            ],
+            [
+              1792116622,
+              41
+            ],
+            [
+              1792117522,
+              46
+            ],
+            [
+              1792118422,
+              51
+            ],
+            [
+              1792119322,
+              54
+            ],
+            [
+              1792120222,
+              54
+            ],
+            [
+              1792121122,
+              50
+            ],
+            [
+              1792122022,
+              47
+            ],
+            [
+              1792122922,
+              46
+            ],
+            [
+              1792123822,
+              50
+            ],
+            [
+              1792124722,
+              59
+            ],
+            [
+              1792125622,
+              71
+            ],
+            [
+              1792126522,
+              84
+            ],
+            [
+              1792127422,
+              93
+            ],
+            [
+              1792128322,
+              95
+            ],
+            [
+              1792129222,
+              89
+            ],
+            [
+              1792130122,
+              78
+            ],
+            [
+              1792131022,
+              64
+            ],
+            [
+              1792131922,
+              52
+            ],
+            [
+              1792132822,
+              46
+            ],
+            [
+              1792133722,
+              46
+            ],
+            [
+              1792134622,
+              51
+            ],
+            [
+              1792135522,
+              58
+            ],
+            [
+              1792136422,
+              62
+            ],
+            [
+              1792137322,
+              62
+            ],
+            [
+              1792138222,
+              56
+            ],
+            [
+              1792139122,
+              47
+            ],
+            [
+              1792140022,
+              37
+            ],
+            [
+              1792140922,
+              32
+            ],
+            [
+              1792141822,
+              32
+            ],
+            [
+              1792142722,
+              40
+            ],
+            [
+              1792143622,
+              53
+            ],
+            [
+              1792144522,
+              67
+            ],
+            [
+              1792145422,
+              78
+            ],
+            [
+              1792146322,
+              84
+            ],
+            [
+              1792147222,
+              84
+            ],
+            [
+              1792148122,
+              80
+            ],
+            [
+              1792149022,
+              74
+            ],
+            [
+              1792149922,
+              69
+            ],
+            [
+              1792150822,
+              67
+            ],
+            [
+              1792151722,
+              68
+            ],
+            [
+              1792152622,
+              70
+            ],
+            [
+              1792153522,
+              71
+            ],
+            [
+              1792154422,
+              69
+            ],
+            [
+              1792155322,
+              62
+            ],
+            [
+              1792156222,
+              53
+            ],
+            [
+              1792157122,
+              43
+            ],
+            [
+              1792158022,
+              36
+            ],
+            [
+              1792158922,
+              34
+            ],
+            [
+              1792159822,
+              38
+            ],
+            [
+              1792160722,
+              45
+            ],
+            [
+              1792161622,
+              53
+            ],
+            [
+              1792162522,
+              59
+            ],
+            [
+              1792163422,
+              61
+            ],
+            [
+              1792164322,
+              60
+            ],
+            [
+              1792165222,
+              56
+            ],
+            [
+              1792166122,
+              54
+            ],
+            [
+              1792167022,
+              55
+            ],
+            [
+              1792167922,
+              61
+            ],
+            [
+              1792168822,
+              72
+            ],
+            [
+              1792169722,
+              83
+            ],
+            [
+              1792170622,
+              92
+            ],
+            [
+              1792171522,
+              94
+            ],
+            [
+              1792172422,
+              89
+            ],
+            [
+              1792173322,
+              77
+            ],
+            [
+              1792174222,
+              62
+            ],
+            [
+              1792175122,
+              48
+            ],
+            [
+              1792176022,
+              39
+            ],
+            [
+              1792176922,
+              37
+            ],
+            [
+              1792177822,
+              41
+            ],
+            [
+              1792178722,
+              49
+            ],
+            [
+              1792179622,
+              56
+            ],
+            [
+              1792180522,
+              60
+            ],
+            [
+              1792181422,
+              58
+            ],
+            [
+              1792182322,
+              52
+            ],
+            [
+              1792183222,
+              45
+            ],
+            [
+              1792184122,
+              40
+            ],
+            [
+              1792185022,
+              39
+            ],
+            [
+              1792185922,
+              46
+            ],
+            [
+              1792186822,
+              57
+            ],
+            [
+              1792187722,
+              70
+            ],
+            [
+              1792188622,
+              81
+            ]
+          ]
+        ]
+      ],
+      "upload": [
+        [
+          [
+            [
+              1792102222,
+              24
+            ],
+            [
+              1792103122,
+              26
+            ],
+            [
+              1792104022,
+              26
+            ],
+            [
+              1792104922,
+              25
+            ],
+            [
+              1792105822,
+              23
+            ],
+            [
+              1792106722,
+              22
+            ],
+            [
+              1792107622,
+              23
+            ],
+            [
+              1792108522,
+              24
+            ],
+            [
+              1792109422,
+              26
+            ],
+            [
+              1792110322,
+              26
+            ],
+            [
+              1792111222,
+              25
+            ],
+            [
+              1792112122,
+              23
+            ],
+            [
+              1792113022,
+              20
+            ],
+            [
+              1792113922,
+              16
+            ],
+            [
+              1792114822,
+              14
+            ],
+            [
+              1792115722,
+              13
+            ],
+            [
+              1792116622,
+              14
+            ],
+            [
+              1792117522,
+              15
+            ],
+            [
+              1792118422,
+              17
+            ],
+            [
+              1792119322,
+              18
+            ],
+            [
+              1792120222,
+              18
+            ],
+            [
+              1792121122,
+              17
+            ],
+            [
+              1792122022,
+              16
+            ],
+            [
+              1792122922,
+              15
+            ],
+            [
+              1792123822,
+              17
+            ],
+            [
+              1792124722,
+              20
+            ],
+            [
+              1792125622,
+              24
+            ],
+            [
+              1792126522,
+              28
+            ],
+            [
+              1792127422,
+              31
+            ],
+            [
+              1792128322,
+              32
+            ],
+            [
+              1792129222,
+              30
+            ],
+            [
+              1792130122,
+              26
+            ],
+            [
+              1792131022,
+              21
+            ],
+            [
+              1792131922,
+              17
+            ],
+            [
+              1792132822,
+              15
+            ],
+            [
+              1792133722,
+              15
+            ],
+            [
+              1792134622,
+              17
+            ],
+            [
+              1792135522,
+              19
+            ],
+            [
+              1792136422,
+              21
+            ],
+            [
+              1792137322,
+              21
+            ],
+            [
+              1792138222,
+              19
+            ],
+            [
+              1792139122,
+              16
+            ],
+            [
+              1792140022,
+              12
+            ],
+            [
+              1792140922,
+              11
+            ],
+            [
+              1792141822,
+              11
+            ],
+            [
+              1792142722,
+              13
+            ],
+            [
+              1792143622,
+              18
+            ],
+            [
+              1792144522,
+              22
+            ],
+            [
+              1792145422,
+              26
+            ],
+            [
+              1792146322,
+              28
+            ],
+            [
+              1792147222,
+              28
+            ],
+            [
+              1792148122,
+              27
+            ],
+            [
+              1792149022,
+              25
+            ],
+            [
+              1792149922,
+              23
+            ],
+            [
+              1792150822,
+              22
+            ],
+            [
+              1792151722,
+              23
+            ],
+            [
+              1792152622,
+              23
+            ],
+            [
+              1792153522,
+              24
+            ],
+            [
+              1792154422,
+              23
+            ],
+            [
+              1792155322,
+              21
+            ],
+            [
+              1792156222,
+              18
+            ],
+            [
+              1792157122,
+              14
+            ],
+            [
+              1792158022,
+              12
+            ],
+            [
+              1792158922,
+              11
+            ],
+            [
+              1792159822,
+              13
+            ],
+            [
+              1792160722,
+              15
+            ],
+            [
+              1792161622,
+              18
+            ],
+            [
+              1792162522,
+              20
+            ],
+            [
+              1792163422,
+              20
+            ],
+            [
+              1792164322,
+              20
+            ],
+            [
+              1792165222,
+              19
+            ],
+            [
+              1792166122,
+              18
+            ],
+            [
+              1792167022,
+              18
+            ],
+            [
+              1792167922,
+              20
+            ],
+            [
+              1792168822,
+              24
+            ],
+            [
+              1792169722,
+              28
+            ],
+            [
+              1792170622,
+              31
+            ],
+            [
+              1792171522,
+              31
+            ],
+            [
+              1792172422,
+              30
+            ],
+            [
+              1792173322,
+              26
+            ],
+            [
+              1792174222,
+              21
+            ],
+            [
+              1792175122,
+              16
+            ],
+            [
+              1792176022,
+              13
+            ],
+            [
+              1792176922,
+              12
+            ],
+            [
+              1792177822,
+              14
+            ],
+            [
+              1792178722,
+              16
+            ],
+            [
+              1792179622,
+              19
+            ],
+            [
+              1792180522,
+              20
+            ],
+            [
+              1792181422,
+              19
+            ],
+            [
+              1792182322,
+              17
+            ],
+            [
+              1792183222,
+              15
+            ],
+            [
+              1792184122,
+              13
+            ],
+            [
+              1792185022,
+              13
+            ],
+            [
+              1792185922,
+              15
+            ],
+            [
+              1792186822,
+              19
+            ],
+            [
+              1792187722,
+              23
+            ],
+            [
+              1792188622,
+              27
+            ]
+          ]
+        ]
+      ],
+      "ifInDiscards": [
+        [
+          0
+        ]
+      ],
+      "ifOutDiscards": [
+        [
+          0
+        ]
+      ],
+      "ifInErrors": [
+        [
+          0
+        ]
+      ],
+      "ifOutErrors": [
+        [
+          0
+        ]
+      ],
+      "tcpSamples": [
+        [
+          1440
+        ]
+      ],
+      "retrans": [
+        [
+          12
+        ]
+      ],
+      "disks": [
+        [
+          "Disk 1",
+          "diskHealthStatus",
+          "",
+          1
+        ],
+        [
+          "Disk 1",
+          "diskTemperature",
+          "",
+          32
+        ],
+        [
+          "Disk 1",
+          "diskBadSector",
+          "",
+          0
+        ],
+        [
+          "Disk 1",
+          "diskStatus",
+          "",
+          1
+        ],
+        [
+          "Disk 2",
+          "diskHealthStatus",
+          "",
+          1
+        ],
+        [
+          "Disk 2",
+          "diskTemperature",
+          "",
+          33
+        ],
+        [
+          "Disk 2",
+          "diskBadSector",
+          "",
+          0
+        ],
+        [
+          "Disk 2",
+          "diskStatus",
+          "",
+          1
+        ],
+        [
+          "Disk 3",
+          "diskHealthStatus",
+          "",
+          1
+        ],
+        [
+          "Disk 3",
+          "diskTemperature",
+          "",
+          34
+        ],
+        [
+          "Disk 3",
+          "diskBadSector",
+          "",
+          0
+        ],
+        [
+          "Disk 3",
+          "diskStatus",
+          "",
+          1
+        ],
+        [
+          "Disk 4",
+          "diskHealthStatus",
+          "",
+          1
+        ],
+        [
+          "Disk 4",
+          "diskTemperature",
+          "",
+          35
+        ],
+        [
+          "Disk 4",
+          "diskBadSector",
+          "",
+          0
+        ],
+        [
+          "Disk 4",
+          "diskStatus",
+          "",
+          1
+        ],
+        [
+          "Disk 5",
+          "diskHealthStatus",
+          "",
+          1
+        ],
+        [
+          "Disk 5",
+          "diskTemperature",
+          "",
+          36
+        ],
+        [
+          "Disk 5",
+          "diskBadSector",
+          "",
+          0
+        ],
+        [
+          "Disk 5",
+          "diskStatus",
+          "",
+          1
+        ],
+        [
+          "Disk 6",
+          "diskHealthStatus",
+          "",
+          1
+        ],
+        [
+          "Disk 6",
+          "diskTemperature",
+          "",
+          37
+        ],
+        [
+          "Disk 6",
+          "diskBadSector",
+          "",
+          0
+        ],
+        [
+          "Disk 6",
+          "diskStatus",
+          "",
+          1
+        ]
+      ]
+    },
+    "gateway24": {
+      "stream": [
+        [
+          [
+            [
+              1792105822,
+              0
+            ],
+            [
+              1792109422,
+              1
+            ],
+            [
+              1792113022,
+              2
+            ],
+            [
+              1792116622,
+              3
+            ],
+            [
+              1792120222,
+              0
+            ],
+            [
+              1792123822,
+              1
+            ],
+            [
+              1792127422,
+              2
+            ],
+            [
+              1792131022,
+              3
+            ],
+            [
+              1792134622,
+              0
+            ],
+            [
+              1792138222,
+              1
+            ],
+            [
+              1792141822,
+              2
+            ],
+            [
+              1792145422,
+              3
+            ],
+            [
+              1792149022,
+              0
+            ],
+            [
+              1792152622,
+              1
+            ],
+            [
+              1792156222,
+              2
+            ],
+            [
+              1792159822,
+              3
+            ],
+            [
+              1792163422,
+              0
+            ],
+            [
+              1792167022,
+              1
+            ],
+            [
+              1792170622,
+              2
+            ],
+            [
+              1792174222,
+              3
+            ],
+            [
+              1792177822,
+              0
+            ],
+            [
+              1792181422,
+              1
+            ],
+            [
+              1792185022,
+              2
+            ],
+            [
+              1792188622,
+              3
+            ]
+          ]
+        ]
+      ],
+      "bounds": {
+        "start": 1792102222,
+        "end": 1792188622,
+        "step": 3600
+      },
+      "events": [
+        [
+          "Threat Detected and Blocked",
+          [
+            [
+              1792105822,
+              0
+            ],
+            [
+              1792109422,
+              1
+            ],
+            [
+              1792113022,
+              2
+            ],
+            [
+              1792116622,
+              3
+            ],
+            [
+              1792120222,
+              0
+            ],
+            [
+              1792123822,
+              1
+            ],
+            [
+              1792127422,
+              2
+            ],
+            [
+              1792131022,
+              3
+            ],
+            [
+              1792134622,
+              0
+            ],
+            [
+              1792138222,
+              1
+            ],
+            [
+              1792141822,
+              2
+            ],
+            [
+              1792145422,
+              3
+            ],
+            [
+              1792149022,
+              0
+            ],
+            [
+              1792152622,
+              1
+            ],
+            [
+              1792156222,
+              2
+            ],
+            [
+              1792159822,
+              3
+            ],
+            [
+              1792163422,
+              0
+            ],
+            [
+              1792167022,
+              1
+            ],
+            [
+              1792170622,
+              2
+            ],
+            [
+              1792174222,
+              3
+            ],
+            [
+              1792177822,
+              0
+            ],
+            [
+              1792181422,
+              1
+            ],
+            [
+              1792185022,
+              2
+            ],
+            [
+              1792188622,
+              3
+            ]
+          ]
+        ]
+      ],
+      "rules": [
+        [
+          "Example",
+          "Filter",
+          [
+            [
+              1792105822,
+              0
+            ],
+            [
+              1792109422,
+              1
+            ],
+            [
+              1792113022,
+              2
+            ],
+            [
+              1792116622,
+              3
+            ],
+            [
+              1792120222,
+              0
+            ],
+            [
+              1792123822,
+              1
+            ],
+            [
+              1792127422,
+              2
+            ],
+            [
+              1792131022,
+              3
+            ],
+            [
+              1792134622,
+              0
+            ],
+            [
+              1792138222,
+              1
+            ],
+            [
+              1792141822,
+              2
+            ],
+            [
+              1792145422,
+              3
+            ],
+            [
+              1792149022,
+              0
+            ],
+            [
+              1792152622,
+              1
+            ],
+            [
+              1792156222,
+              2
+            ],
+            [
+              1792159822,
+              3
+            ],
+            [
+              1792163422,
+              0
+            ],
+            [
+              1792167022,
+              1
+            ],
+            [
+              1792170622,
+              2
+            ],
+            [
+              1792174222,
+              3
+            ],
+            [
+              1792177822,
+              0
+            ],
+            [
+              1792181422,
+              1
+            ],
+            [
+              1792185022,
+              2
+            ],
+            [
+              1792188622,
+              3
+            ]
+          ]
+        ]
+      ],
+      "threats": [],
+      "inventory": []
+    },
+    "security24": {
+      "decisions": [],
+      "sensor": [
+        [
+          1
+        ]
+      ],
+      "bounds": {
+        "start": 1792102222,
+        "end": 1792188622,
+        "step": 900
+      }
+    },
+    "contentBlocks": {
+      "at": 1792188622,
+      "hourly": [
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3
+      ],
+      "total": 36
+    },
+    "health": {
+      "library": []
+    },
+    "downloads": {},
+    "diskHealth": {
+      "disks": [
+        [
+          "Disk 1",
+          "diskHealthStatus",
+          "",
+          1
+        ],
+        [
+          "Disk 1",
+          "diskTemperature",
+          "",
+          32
+        ],
+        [
+          "Disk 1",
+          "diskBadSector",
+          "",
+          0
+        ],
+        [
+          "Disk 1",
+          "diskStatus",
+          "",
+          1
+        ],
+        [
+          "Disk 2",
+          "diskHealthStatus",
+          "",
+          1
+        ],
+        [
+          "Disk 2",
+          "diskTemperature",
+          "",
+          33
+        ],
+        [
+          "Disk 2",
+          "diskBadSector",
+          "",
+          0
+        ],
+        [
+          "Disk 2",
+          "diskStatus",
+          "",
+          1
+        ],
+        [
+          "Disk 3",
+          "diskHealthStatus",
+          "",
+          1
+        ],
+        [
+          "Disk 3",
+          "diskTemperature",
+          "",
+          34
+        ],
+        [
+          "Disk 3",
+          "diskBadSector",
+          "",
+          0
+        ],
+        [
+          "Disk 3",
+          "diskStatus",
+          "",
+          1
+        ],
+        [
+          "Disk 4",
+          "diskHealthStatus",
+          "",
+          1
+        ],
+        [
+          "Disk 4",
+          "diskTemperature",
+          "",
+          35
+        ],
+        [
+          "Disk 4",
+          "diskBadSector",
+          "",
+          0
+        ],
+        [
+          "Disk 4",
+          "diskStatus",
+          "",
+          1
+        ],
+        [
+          "Disk 5",
+          "diskHealthStatus",
+          "",
+          1
+        ],
+        [
+          "Disk 5",
+          "diskTemperature",
+          "",
+          36
+        ],
+        [
+          "Disk 5",
+          "diskBadSector",
+          "",
+          0
+        ],
+        [
+          "Disk 5",
+          "diskStatus",
+          "",
+          1
+        ],
+        [
+          "Disk 6",
+          "diskHealthStatus",
+          "",
+          1
+        ],
+        [
+          "Disk 6",
+          "diskTemperature",
+          "",
+          37
+        ],
+        [
+          "Disk 6",
+          "diskBadSector",
+          "",
+          0
+        ],
+        [
+          "Disk 6",
+          "diskStatus",
+          "",
+          1
+        ]
+      ]
+    }
+  }
+}

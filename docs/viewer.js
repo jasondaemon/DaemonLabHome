@@ -30,6 +30,14 @@ function show() {
   find('#design').textContent = page.design;
   find('#related').href = '#' + page.related;
   find('#related').textContent = page.link + ' →';
+  find('#sources').replaceChildren(Object.assign(document.createElement('span'), {textContent: 'Source code'}), ...page.sources.map(([label, path]) => {
+    const anchor = document.createElement('a');
+    anchor.href = 'https://github.com/jasondaemon/DaemonLabHome/blob/main/' + path;
+    anchor.textContent = label + ' ↗';
+    anchor.target = '_blank';
+    anchor.rel = 'noopener';
+    return anchor;
+  }));
   find('#back').textContent = previous ? '← Back' : '← Last';
   find('#back').href = '#' + (previous || pages.at(-1)).id;
   find('#next').textContent = next ? 'Next →' : 'Start again ↺';

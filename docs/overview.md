@@ -14,6 +14,8 @@ I put exceptions next to the gauges so a single failure stays visible. The clock
 
 [Trace the failed job →](tasks.md)
 
+**Source code** · [Weather scene](../web/weather.js#L146) · [Observations](../backend/weather.py#L21)
+
 ---
 
 [All screens](../README.md#walk-through-the-dashboard) · [Services →](services.md)

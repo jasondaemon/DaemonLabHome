@@ -1,0 +1,60 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: home-demo
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: home-demo}
+  template:
+    metadata:
+      labels: {app: home-demo}
+    spec:
+      automountServiceAccountToken: false
+      enableServiceLinks: false
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 65532
+        runAsGroup: 65532
+        seccompProfile: {type: RuntimeDefault}
+      containers:
+        - name: portal
+          image: python:3.12-alpine@sha256:c5ba3deef00c7758561a0f03c26f44f10589263d40e732b8748e0d1f38f6dd89
+          command: [python3, -IB, /app/demo.py, --container]
+          ports: [{name: http, containerPort: 8080}]
+          readinessProbe:
+            httpGet: {path: /healthz, port: http}
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities: {drop: [ALL]}
+          resources:
+            requests: {cpu: 20m, memory: 32Mi}
+            limits: {cpu: 350m, memory: 144Mi}
+          volumeMounts:
+            - {name: code, mountPath: /app, readOnly: true}
+      volumes:
+        - name: code
+          projected:
+            sources:
+              - configMap: {name: demo-backend}
+              - configMap: {name: demo-web}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: home-demo
+spec:
+  selector: {app: home-demo}
+  ports:
+    - {name: http, port: 8080, targetPort: http}
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: home-demo
+spec:
+  podSelector:
+    matchLabels: {app: home-demo}
+  policyTypes: [Egress]
+  egress: []

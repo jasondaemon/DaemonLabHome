@@ -14,6 +14,8 @@ Home matches advisory reports to deployed image digests. A newer tag and a packa
 
 [Explore the security map →](security.md)
 
+**Source code** · [Review dialog](../web/app.js#L519) · [Priority rules](../backend/advisories.py#L87)
+
 ---
 
 [← Scheduled tasks](tasks.md) · [All screens](../README.md#walk-through-the-dashboard) · [Security →](security.md)

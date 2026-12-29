@@ -1,0 +1,44 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources:
+  - deploy/demo.yaml
+configMapGenerator:
+  - name: demo-backend
+    files:
+      - backend/access.py
+      - backend/advisories.py
+      - backend/bookmarks.py
+      - backend/countries.json
+      - backend/demo.py
+      - backend/development.py
+      - backend/dispositions.py
+      - backend/media.py
+      - backend/office.py
+      - backend/places.json
+      - backend/roster.json
+      - backend/sample.json
+      - backend/server.py
+      - backend/telemetry.py
+      - backend/weather.py
+  - name: demo-web
+    files:
+      - web/Habblaud-LICENSE
+      - web/app.js
+      - web/classic.js
+      - web/editor.js
+      - web/executive.js
+      - web/floor.js
+      - web/hab-art.js
+      - web/index.html
+      - web/lab.js
+      - web/media.js
+      - web/monitor.js
+      - web/office.css
+      - web/office.js
+      - web/style.css
+      - web/suncalc.js
+      - web/telemetry.css
+      - web/telemetry.js
+      - web/visitors.js
+      - web/weather.js
+      - web/world.svg

@@ -14,6 +14,8 @@ Home separates shared volumes from node root filesystems. Several Kubernetes cla
 
 [Compare the node filesystems →](hosts.md)
 
+**Source code** · [Storage panels](../web/telemetry.js#L864) · [Capacity math](../backend/server.py#L223)
+
 ---
 
 [← Operations](operations.md) · [All screens](../README.md#walk-through-the-dashboard) · [Start again →](overview.md)

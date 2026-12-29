@@ -14,6 +14,8 @@ The assignment comes from a saved inventory. Execution comes from the observed r
 
 [Inspect atlas in the host list →](hosts.md)
 
+**Source code** · [Schedule filters](../web/app.js#L319) · [Job history](../backend/server.py#L81)
+
 ---
 
 [← Office](office.md) · [All screens](../README.md#walk-through-the-dashboard) · [Updates →](updates.md)

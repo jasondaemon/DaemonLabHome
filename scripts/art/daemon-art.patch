@@ -1,0 +1,939 @@
+diff --git a/client/src/art/api.ts b/client/src/art/api.ts
+index 4044202..3bd3056 100644
+--- a/client/src/art/api.ts
++++ b/client/src/art/api.ts
+@@ -143,6 +143,13 @@ export type FurnitureKind =
+   | 'desk_back' // 2x1. Mesa vista pelo outro lado: vemos a TRASEIRA do monitor; a pessoa senta ao NORTE dela, virada para baixo (rosto visível). Para ilhas de mesas face a face. Mesmas variants de desk.
+   | 'office_chair_front' // 1x1 assento virado para BAIXO (encosto ao norte, desenhado ANTES do personagem; sem front). Par da desk_back.
+   | 'office_chair' // 1x1 assento. Encosto ao sul (personagem senta virado para cima, de costas). front = encosto.
++  | 'studio_keys'
++  | 'studio_mic'
++  | 'network_rack'
++  | 'studio_rack'
++  | 'block_bench'
++  | 'block_planter'
++  | 'block_kiln'
+   | 'bookshelf' // 2x1 encostada na parede norte. Livros coloridos.
+   | 'filing_cabinet' // 1x1 arquivo de gavetas.
+   | 'printer' // 1x1 impressora sobre móvel baixo.
+@@ -217,10 +224,17 @@ export interface FurnitureDef {
+  * Ordenação de profundidade: por y da âncora no mundo (maior y = desenhado depois).
+  */
+ export const FURNITURE: Readonly<Record<FurnitureKind, FurnitureDef>> = {
+-  desk: { mount: 'floor', footprint: { w: 2, h: 1 }, blocks: true, variants: ['wood', 'white', 'dark'] },
+-  desk_back: { mount: 'floor', footprint: { w: 2, h: 1 }, blocks: true, variants: ['wood', 'white', 'dark'] },
++  desk: { mount: 'floor', footprint: { w: 2, h: 1 }, blocks: true, variants: ['wood', 'white', 'dark', 'mixing'] },
++  desk_back: { mount: 'floor', footprint: { w: 2, h: 1 }, blocks: true, variants: ['wood', 'white', 'dark', 'mixing'] },
+   office_chair_front: { mount: 'floor', footprint: { w: 1, h: 1 }, blocks: false, seat: true, variants: ['black', 'blue', 'red', 'green', 'gray'] },
+   office_chair: { mount: 'floor', footprint: { w: 1, h: 1 }, blocks: false, seat: true, variants: ['black', 'blue', 'red', 'green', 'gray'] },
++  studio_keys: { mount: 'floor', footprint: { w: 2, h: 1 }, blocks: true },
++  studio_mic: { mount: 'floor', footprint: { w: 1, h: 1 }, blocks: true },
++  network_rack: { mount: 'floor', footprint: { w: 1, h: 1 }, blocks: true, variants: ['server', 'switch'] },
++  studio_rack: { mount: 'floor', footprint: { w: 1, h: 1 }, blocks: true },
++  block_bench: { mount: 'floor', footprint: { w: 2, h: 1 }, blocks: true },
++  block_planter: { mount: 'floor', footprint: { w: 1, h: 1 }, blocks: true },
++  block_kiln: { mount: 'floor', footprint: { w: 1, h: 1 }, blocks: true },
+   bookshelf: { mount: 'floor', footprint: { w: 2, h: 1 }, blocks: true },
+   filing_cabinet: { mount: 'floor', footprint: { w: 1, h: 1 }, blocks: true },
+   printer: { mount: 'floor', footprint: { w: 1, h: 1 }, blocks: true },
+@@ -229,20 +243,20 @@ export const FURNITURE: Readonly<Record<FurnitureKind, FurnitureDef>> = {
+   plant_tall: { mount: 'floor', footprint: { w: 1, h: 1 }, blocks: true, variants: ['palm', 'ficus', 'monstera', 'bonsai'] },
+   glass_partition: { mount: 'floor', footprint: { w: 1, h: 1 }, blocks: true, variants: ['h', 'v', 'end', 'vtop'] },
+   binder_shelf: { mount: 'floor', footprint: { w: 1, h: 1 }, blocks: true },
+-  meeting_table: { mount: 'floor', footprint: { w: 3, h: 2 }, blocks: true },
++  meeting_table: { mount: 'floor', footprint: { w: 3, h: 2 }, blocks: true, variants: ['standard', 'proofs'] },
+   stool: { mount: 'floor', footprint: { w: 1, h: 1 }, blocks: false, seat: true },
+   floor_lamp: { mount: 'floor', footprint: { w: 1, h: 1 }, blocks: true },
+   water_cooler: { mount: 'floor', footprint: { w: 1, h: 1 }, blocks: true },
+-  whiteboard: { mount: 'wall', footprint: { w: 3, h: 0 }, blocks: false },
++  whiteboard: { mount: 'wall', footprint: { w: 3, h: 0 }, blocks: false, variants: ['standard', 'assignment'] },
+   window: { mount: 'wall', footprint: { w: 2, h: 0 }, blocks: false },
+   clock: { mount: 'wall', footprint: { w: 1, h: 0 }, blocks: false },
+-  poster: { mount: 'wall', footprint: { w: 1, h: 0 }, blocks: false, variants: ['code', 'coffee', 'rocket', 'cat', 'bug', 'ship_it'] },
++  poster: { mount: 'wall', footprint: { w: 1, h: 0 }, blocks: false, variants: ['code', 'coffee', 'rocket', 'cat', 'bug', 'ship_it', 'front-page', 'electric-guitar', 'bass-guitar', 'acoustic-panel', 'arcade-flyer', 'block-map', 'block-tools', 'tron'] },
+   painting: { mount: 'wall', footprint: { w: 2, h: 0 }, blocks: false },
+   tv: { mount: 'wall', footprint: { w: 2, h: 0 }, blocks: false },
+   light_switch: { mount: 'wall', footprint: { w: 1, h: 0 }, blocks: false, variants: ['on', 'off'] },
+   elevator: { mount: 'wall', footprint: { w: 2, h: 0 }, blocks: false, states: 5 },
+   door_frame: { mount: 'wall', footprint: { w: 2, h: 0 }, blocks: false },
+-  sign: { mount: 'wall', footprint: { w: 3, h: 0 }, blocks: false },
++  sign: { mount: 'wall', footprint: { w: 3, h: 0 }, blocks: false, variants: ['standard', 'masthead', 'studio', 'arcade', 'workshop'] },
+   mirror: { mount: 'wall', footprint: { w: 1, h: 0 }, blocks: false },
+   shelf_wall: { mount: 'wall', footprint: { w: 2, h: 0 }, blocks: false },
+   counter: { mount: 'floor', footprint: { w: 1, h: 1 }, blocks: true, variants: ['plain', 'drawers'] },
+@@ -250,15 +264,15 @@ export const FURNITURE: Readonly<Record<FurnitureKind, FurnitureDef>> = {
+   coffee_machine: { mount: 'floor', footprint: { w: 1, h: 1 }, blocks: true, states: 2 },
+   microwave: { mount: 'floor', footprint: { w: 1, h: 1 }, blocks: true },
+   fridge: { mount: 'floor', footprint: { w: 1, h: 1 }, blocks: true },
+-  vending_machine: { mount: 'floor', footprint: { w: 1, h: 1 }, blocks: true },
+-  cafe_table: { mount: 'floor', footprint: { w: 1, h: 1 }, blocks: true },
++  vending_machine: { mount: 'floor', footprint: { w: 1, h: 1 }, blocks: true, variants: ['standard', 'mountain-dew'] },
++  cafe_table: { mount: 'floor', footprint: { w: 1, h: 1 }, blocks: true, variants: ['standard', 'proofs'] },
+   cafe_chair: { mount: 'floor', footprint: { w: 1, h: 1 }, blocks: false, seat: true, variants: ['up', 'down', 'left', 'right'] },
+   sofa: { mount: 'floor', footprint: { w: 3, h: 1 }, blocks: false, seat: true, variants: ['down', 'up'] },
+   armchair: { mount: 'floor', footprint: { w: 1, h: 1 }, blocks: false, seat: true, variants: ['up', 'down', 'left', 'right'] },
+-  coffee_table: { mount: 'floor', footprint: { w: 2, h: 1 }, blocks: true },
++  coffee_table: { mount: 'floor', footprint: { w: 2, h: 1 }, blocks: true, variants: ['standard', 'proofs', 'block-model'] },
+   pingpong_table: { mount: 'floor', footprint: { w: 3, h: 2 }, blocks: true },
+   beanbag: { mount: 'floor', footprint: { w: 1, h: 1 }, blocks: false, seat: true, variants: ['red', 'blue', 'yellow', 'green'] },
+-  arcade: { mount: 'floor', footprint: { w: 1, h: 1 }, blocks: true },
++  arcade: { mount: 'floor', footprint: { w: 1, h: 1 }, blocks: true, variants: ['standard', 'orbit', 'circuit', 'drift'] },
+   toilet_stall: { mount: 'floor', footprint: { w: 2, h: 2 }, blocks: true, states: 2 },
+   sink: { mount: 'floor', footprint: { w: 1, h: 1 }, blocks: true },
+   reception_desk: { mount: 'floor', footprint: { w: 3, h: 1 }, blocks: true },
+@@ -309,9 +323,15 @@ export type ScreenMode =
+   | 'progress' // terminal escuro com uma barra de progresso/spinner andando (esperando um comando terminar)
+   // --- vida social (aditivo; pensados para a TV do lounge e o fliperama, mas valem para qualquer tela)
+   | 'show' // programa de TV animado; mapeamento FIXO pelo `seed`: seed % 3 === 0 futebol (campo, jogadores, bola; de tempos em tempos a bola entra no gol e a tela pisca "GOL"), 1 novela (dois rostos em close, corações), 2 desenho animado (cores vivas)
++  | 'attract' // original cabinet demo loops
+   | 'game'; // videogame (dois jogadores); mapeamento FIXO pelo `seed`: seed % 2 === 0 corrida em tela dividida (dois carrinhos na pista), 1 luta (dois bonecos e barras de vida)
+ 
+ export interface RoomTheme {
++  newsroom?: true;
++  studio?: true;
++  arcade?: true;
++  workshop?: true;
++  infrastructure?: true;
+   carpet: string;
+   carpet2: string;
+   wall: WallStyle;
+diff --git a/client/src/art/dynamic.ts b/client/src/art/dynamic.ts
+index 8051507..10033b6 100644
+--- a/client/src/art/dynamic.ts
++++ b/client/src/art/dynamic.ts
+@@ -280,6 +280,38 @@ export function drawScreen(ctx: Ctx, r: Rect, mode: ScreenMode, t: number, seed:
+       else drawCartoon(ctx, x, y, w, h, t, s);
+       break;
+     }
++    case 'attract': {
++      const step = Math.max(0, Math.floor(t / 140));
++      const palette = ['#71f3e3', '#f88fde', '#ffbc7a'];
++      fill(ctx, x, y, w, h, '#16172d');
++      if (s % 3 === 0) {
++        // A comet orbits a tiny planet.
++        fill(ctx, x + 4, y + 2, 2, 2, '#8178b2');
++        const orbit = [[2, 1], [4, 0], [6, 1], [8, 2], [7, 4], [5, 5], [3, 4], [1, 3]];
++        for (let tail = 2; tail >= 0; tail--) {
++          const [ox, oy] = orbit[(step + orbit.length - tail) % orbit.length];
++          fill(ctx, x + ox, y + oy, 1, 1, tail ? '#447783' : palette[0]);
++        }
++      } else if (s % 3 === 1) {
++        // A pulse traverses a set of circuits.
++        fill(ctx, x + 1, y + 1, w - 2, 1, '#634268');
++        fill(ctx, x + 1, y + 3, w - 2, 1, '#634268');
++        fill(ctx, x + 1, y + 5, w - 2, 1, '#634268');
++        for (let row = 0; row < 3; row++) {
++          const px = 1 + (step + row * 3) % Math.max(1, w - 2);
++          fill(ctx, x + px, y + 1 + row * 2, 2, 1, palette[1]);
++        }
++      } else {
++        // A tiny vehicle and passing lane marks.
++        for (let row = 0; row < h; row++) {
++          if ((row + step) % 3 !== 0) fill(ctx, x + 4, y + row, 1, 1, '#77656d');
++        }
++        const car = Math.floor(step / 5) % 2 === 0 ? 1 : 6;
++        fill(ctx, x + car, y + 3, 2, 3, palette[2]);
++        fill(ctx, x + (car === 1 ? 6 : 1), y + (step % 4), 2, 2, '#9187ed');
++      }
++      break;
++    }
+     case 'game': {
+       if (s % 2 === 0) drawRace(ctx, x, y, w, h, t, s);
+       else drawFight(ctx, x, y, w, h, t, s);
+diff --git a/client/src/art/furniture/common.ts b/client/src/art/furniture/common.ts
+index 01cbc52..04220b6 100644
+--- a/client/src/art/furniture/common.ts
++++ b/client/src/art/furniture/common.ts
+@@ -2,7 +2,7 @@
+ import { mix, ramp, shade, type Ramp } from '../core/color';
+ import type { PixelBuf } from '../core/pixbuf';
+ import { floorSheet, rectAt, type BufFurniture } from '../core/sprite';
+-import { M, contact, foliage, frontFace, glass, monitorBack, mug, papers, pick, pot, rngOf, topFace, underRect, woodGrain } from './kit';
++import { M, contact, foliage, frontFace, glass, monitorBack, mug, newsprint, papers, pick, pot, rngOf, topFace, underRect, woodGrain } from './kit';
+ 
+ // ------------------------------------------------------------------ copa
+ 
+@@ -214,7 +214,7 @@ export function vendingMachine(): BufFurniture {
+   return { base: s };
+ }
+ 
+-export function cafeTable(): BufFurniture {
++export function cafeTable(proofs = false): BufFurniture {
+   const s = floorSheet(1, 1, 4);
+   const b = s.buf;
+   b.ellipse(8, 14.5, 3.5, 1.3, '#3a3f4b');
+@@ -225,11 +225,14 @@ export function cafeTable(): BufFurniture {
+   b.ellipse(8, 4.8, 7, 3.2, t.lt);
+   b.set(4, 3, t.hi);
+   b.set(5, 3, t.hi);
+-  // Vasinho com flor.
+-  b.rect(7, 2, 2, 2, '#8fc8f0');
+-  b.set(7, 1, '#4cae6a');
+-  b.set(8, 0, '#f26d8a');
+-  b.set(8, 1, '#4cae6a');
++  if (proofs) newsprint(b, 4, 1, 8, 6);
++  else {
++    // Vasinho com flor.
++    b.rect(7, 2, 2, 2, '#8fc8f0');
++    b.set(7, 1, '#4cae6a');
++    b.set(8, 0, '#f26d8a');
++    b.set(8, 1, '#4cae6a');
++  }
+   b.outline();
+   contact(b, 3, 13, 10, 3, 0.22);
+   return { base: s };
+@@ -481,7 +484,7 @@ export function armchair(variant: string | undefined): BufFurniture {
+   return { base: s };
+ }
+ 
+-export function coffeeTable(seed: number): BufFurniture {
++export function coffeeTable(seed: number, proofs = false): BufFurniture {
+   const s = floorSheet(2, 1, 6);
+   const b = s.buf;
+   const w = ramp('#5d4637', 0.06);
+@@ -499,11 +502,16 @@ export function coffeeTable(seed: number): BufFurniture {
+     b.rect(x, y, 2, 2, c);
+     b.set(x, y, shade(c, 0.2));
+   }
+-  // Revistas.
+-  b.rect(19, 3, 8, 5, '#3f7fd8');
+-  b.rect(20, 2, 7, 5, '#f4f2ee');
+-  b.rect(21, 3, 4, 2, '#e05a5a');
+-  b.hline(21, 25, 6, '#b9c2d0');
++  if (proofs) {
++    newsprint(b, 17, 3, 9, 6);
++    newsprint(b, 21, 1, 8, 7);
++  } else {
++    // Revistas.
++    b.rect(19, 3, 8, 5, '#3f7fd8');
++    b.rect(20, 2, 7, 5, '#f4f2ee');
++    b.rect(21, 3, 4, 2, '#e05a5a');
++    b.hline(21, 25, 6, '#b9c2d0');
++  }
+   if (seed % 2) mug(b, 4, 4, '#f2c14e');
+   b.outline();
+   contact(b, 0, 12, 32, 4, 0.22);
+@@ -563,14 +571,15 @@ export function beanbag(variant: string | undefined): BufFurniture {
+   return { base: s };
+ }
+ 
+-export function arcade(): BufFurniture {
++export function arcade(variant?: string): BufFurniture {
+   const s = floorSheet(1, 1, 24);
+   const b = s.buf;
+-  const m = ramp('#5b3f9a', 0.07);
++  const m = ramp(variant === 'orbit' ? '#277d88' : variant === 'circuit' ? '#803878' : variant === 'drift' ? '#865032' : '#5b3f9a', 0.07);
++  const accent = variant === 'orbit' ? '#74f5e4' : variant === 'circuit' ? '#f988df' : variant === 'drift' ? '#ffc58d' : '#f2c14e';
+   frontFace(b, 1, -20, 14, 36, m);
+   b.vline(1, -20, 15, m.lt);
+   // Letreiro aceso.
+-  b.rect(1, -22, 14, 4, '#f2c14e');
++  b.rect(1, -22, 14, 4, accent);
+   b.hline(1, 14, -22, '#fff2b0');
+   for (const x of [3, 5, 8, 10, 12]) b.set(x, -20, '#e05a5a');
+   // Tela.
+@@ -592,7 +601,7 @@ export function arcade(): BufFurniture {
+   b.set(6, 4, '#f2a03d');
+   b.set(9, 4, '#f2a03d');
+   // Arte lateral.
+-  b.line(2, 13, 6, 9, '#e47aa8');
++  b.line(2, 13, 6, 9, accent);
+   b.line(3, 13, 7, 9, '#36b0b0');
+   b.outline();
+   contact(b, 0, 13, 16, 4, 0.26);
+diff --git a/client/src/art/furniture/index.ts b/client/src/art/furniture/index.ts
+index bfe7910..e5f94b7 100644
+--- a/client/src/art/furniture/index.ts
++++ b/client/src/art/furniture/index.ts
+@@ -5,6 +5,9 @@ import { trim, type BufFurniture } from '../core/sprite';
+ import * as C from './common';
+ import * as O from './office';
+ import * as W from './wall';
++import * as Studio from './studio';
++import * as Workshop from './workshop';
++import * as Infrastructure from './infrastructure';
+ 
+ /** Quantas variações de detalhes (seed) cada kind tem; os demais ignoram a seed. */
+ export const SEED_VARIATIONS: Partial<Record<FurnitureKind, number>> = {
+@@ -41,6 +44,20 @@ function build(kind: FurnitureKind, variant: string | undefined, state: number,
+       return O.officeChair(variant);
+     case 'office_chair_front':
+       return O.officeChairFront(variant);
++    case 'block_bench':
++      return Workshop.blockBench();
++    case 'block_planter':
++      return Workshop.blockPlanter();
++    case 'block_kiln':
++      return Workshop.blockKiln();
++    case 'studio_keys':
++      return Studio.studioKeys();
++    case 'studio_mic':
++      return Studio.studioMic();
++    case 'network_rack':
++      return Infrastructure.networkRack(variant === 'switch');
++    case 'studio_rack':
++      return Studio.studioRack();
+     case 'bookshelf':
+       return O.bookshelf(seed);
+     case 'filing_cabinet':
+@@ -58,7 +75,7 @@ function build(kind: FurnitureKind, variant: string | undefined, state: number,
+     case 'binder_shelf':
+       return O.binderShelf(seed);
+     case 'meeting_table':
+-      return O.meetingTable(seed);
++      return O.meetingTable(seed, variant === 'proofs');
+     case 'stool':
+       return O.stool();
+     case 'floor_lamp':
+@@ -66,7 +83,7 @@ function build(kind: FurnitureKind, variant: string | undefined, state: number,
+     case 'water_cooler':
+       return O.waterCooler();
+     case 'whiteboard':
+-      return W.whiteboard();
++      return W.whiteboard(variant === 'assignment');
+     case 'window':
+       return W.windowItem();
+     case 'clock':
+@@ -84,7 +101,7 @@ function build(kind: FurnitureKind, variant: string | undefined, state: number,
+     case 'door_frame':
+       return W.doorFrame();
+     case 'sign':
+-      return W.sign();
++      return W.sign(variant);
+     case 'mirror':
+       return W.mirror();
+     case 'shelf_wall':
+@@ -100,9 +117,9 @@ function build(kind: FurnitureKind, variant: string | undefined, state: number,
+     case 'fridge':
+       return C.fridge();
+     case 'vending_machine':
+-      return C.vendingMachine();
++      return variant === 'mountain-dew' ? Infrastructure.dewMachine() : C.vendingMachine();
+     case 'cafe_table':
+-      return C.cafeTable();
++      return C.cafeTable(variant === 'proofs');
+     case 'cafe_chair':
+       return C.cafeChair(variant);
+     case 'sofa':
+@@ -110,13 +127,13 @@ function build(kind: FurnitureKind, variant: string | undefined, state: number,
+     case 'armchair':
+       return C.armchair(variant);
+     case 'coffee_table':
+-      return C.coffeeTable(seed);
++      return variant === 'block-model' ? Workshop.blockModelTable() : C.coffeeTable(seed, variant === 'proofs');
+     case 'pingpong_table':
+       return C.pingpongTable();
+     case 'beanbag':
+       return C.beanbag(variant);
+     case 'arcade':
+-      return C.arcade();
++      return C.arcade(variant);
+     case 'toilet_stall':
+       return C.toiletStall(state);
+     case 'sink':
+diff --git a/client/src/art/furniture/infrastructure.ts b/client/src/art/furniture/infrastructure.ts
+new file mode 100644
+index 0000000..5985ebc
+--- /dev/null
++++ b/client/src/art/furniture/infrastructure.ts
+@@ -0,0 +1,76 @@
++import { ramp } from '../core/color';
++import { floorSheet, rectAt, type BufFurniture } from '../core/sprite';
++import { contact, frontFace, topFace } from './kit';
++
++const RACK_ROWS = 7;
++const SERVER_STATUS = '#21634f';
++const LINK_STATUS = '#36536c';
++
++export function networkRack(network: boolean): BufFurniture {
++  const s = floorSheet(1, 1, 22);
++  const b = s.buf;
++  const metal = ramp(network ? '#4e637a' : '#434d5b', 0.08);
++  topFace(b, 1, -20, 14, 4, metal);
++  frontFace(b, 1, -16, 14, 32, metal);
++  b.rect(2, -14, 12, 28, '#18202a');
++  for (let row = 0; row < RACK_ROWS; row++) {
++    const y = -14 + row * 4;
++    b.rect(3, y, 10, 3, network ? '#34475b' : '#353e49');
++    if (network) {
++      for (let port = 0; port < 5; port++) {
++        b.set(3 + port * 2, y + 1, '#111820');
++        b.set(3 + port * 2, y + 2, LINK_STATUS);
++      }
++    } else {
++      b.hline(4, 9, y + 1, '#1c242f');
++      b.hline(4, 9, y + 2, '#1c242f');
++      b.set(11, y + 1, SERVER_STATUS);
++    }
++  }
++  b.outline();
++  contact(b, 1, 13, 14, 4, 0.26);
++  s.rects = { face: rectAt(s, 3, -14, 10, 28) };
++  return { base: s };
++}
++
++export function drawRackLights(ctx: CanvasRenderingContext2D, x: number, y: number, network: boolean, now: number, seed: number): void {
++  const phase = Math.floor(now / (network ? 165 : 325));
++  for (let row = 0; row < RACK_ROWS; row++) {
++    if (network) {
++      for (let port = 0; port < 5; port++) {
++        const beat = (phase + ((seed >>> ((row + port) % 24)) & 31) + row * 3 + port * 2) % 11;
++        ctx.fillStyle = beat < 3 ? '#89faff' : beat === 7 ? '#efb865' : LINK_STATUS;
++        ctx.fillRect(x + port * 2, y + row * 4 + 2, 1, 1);
++      }
++    } else {
++      const beat = (phase + (seed & 31) + row * 3) % 11;
++      ctx.fillStyle = beat < 7 ? '#65eb9c' : beat === 8 ? '#e8b851' : SERVER_STATUS;
++      ctx.fillRect(x + 8, y + row * 4 + 1, 1, 1);
++    }
++  }
++}
++
++export function dewMachine(): BufFurniture {
++  const s = floorSheet(1, 1, 24);
++  const b = s.buf;
++  const green = ramp('#476520', 0.08);
++  topFace(b, 0, -23, 16, 3, green);
++  frontFace(b, 0, -20, 16, 36, green);
++  b.rect(1, -18, 12, 23, '#17281d');
++  b.line(1, 1, 11, -17, '#79b634');
++  b.line(3, 4, 12, -12, '#b4dc40');
++  b.rect(3, -16, 7, 3, '#a8df47');
++  b.hline(4, 8, -15, '#285524');
++  const label = ['11101110101', '10101000101', '10101110101', '10101000111', '11001110101'];
++  label.forEach((row, y) => [...row].forEach((pixel, x) => {
++    if (pixel === '1') b.set(2 + x, -10 + y, '#f36559');
++  }));
++  b.rect(13, -12, 2, 12, '#192526');
++  b.set(14, -10, '#b5fb5b');
++  b.set(14, -7, '#d8e8ab');
++  b.rect(2, 6, 10, 5, '#182016');
++  b.hline(3, 10, 6, '#68844c');
++  b.outline();
++  contact(b, 0, 13, 16, 4, 0.26);
++  return { base: s };
++}
+diff --git a/client/src/art/furniture/kit.ts b/client/src/art/furniture/kit.ts
+index cb217f6..f5b7b96 100644
+--- a/client/src/art/furniture/kit.ts
++++ b/client/src/art/furniture/kit.ts
+@@ -155,6 +155,18 @@ export function papers(b: PixelBuf, x: number, y: number, w = 6, h = 4, tone: De
+   for (let i = 1; i < h - 1; i++) b.hline(x + 1, x + 1 + Math.max(1, w - 3 - (i % 2)), y + i, on ? '#93a0b4' : '#b9c2d0');
+ }
+ 
++/** A front page in the office's native pixel grid. */
++export function newsprint(b: PixelBuf, x: number, y: number, w: number, h: number): void {
++  b.rect(x, y, w, h, '#fbefda');
++  b.hline(x + 1, x + w - 2, y + 1, '#833740');
++  b.hline(x + 1, x + w - 2, y + 2, '#47332d');
++  if (h >= 9) {
++    b.rect(x + 1, y + 4, Math.floor(w / 2) - 1, Math.floor(h / 3), '#a69a83');
++    for (let row = y + 4; row < y + h - 1; row += 2) b.hline(x + Math.floor(w / 2), x + w - 2, row, '#8b7a65');
++  }
++  b.hline(x + 1, x + w - 2, y + h - 2, '#bcae98');
++}
++
+ export function keyboard(b: PixelBuf, x: number, y: number, w = 10, tone: DeskItemTone = 'light'): void {
+   const pal =
+     tone === 'dark'
+diff --git a/client/src/art/furniture/office.ts b/client/src/art/furniture/office.ts
+index 7a4dfb3..ef588ed 100644
+--- a/client/src/art/furniture/office.ts
++++ b/client/src/art/furniture/office.ts
+@@ -4,9 +4,10 @@
+ import { mix, ramp, shade, type Ramp } from '../core/color';
+ import { floorSheet, rectAt, type BufFurniture, type BufSprite } from '../core/sprite';
+ import type { PixelBuf } from '../core/pixbuf';
++import { mixingControls, monitorSpeaker } from './studio';
+ import {
+   ACCENTS, M, bigLeaf, book, contact, foliage, frontFace, keyboard, leafBlade, monitorBack, monitorFront, mouse, mug,
+-  papers, pencilCup, photoFrame, pick, pot, rngOf, smallSucculent, staticScreen, topFace, underRect, woodGrain,
++  newsprint, papers, pencilCup, photoFrame, pick, pot, rngOf, smallSucculent, staticScreen, topFace, underRect, woodGrain,
+   type DeskItemTone,
+ } from './kit';
+ 
+@@ -26,6 +27,7 @@ function deskMats(variant: string | undefined): DeskMats {
+     case 'white':
+       return { top: M.white, edge: ramp('#d7d6d1', 0.05), legs: M.steel, ped: ramp('#dcdbd6', 0.05) };
+     case 'dark':
++    case 'mixing':
+       return { top: M.walnut, edge: ramp('#5f4535', 0.06), legs: M.graphite, ped: ramp('#5a4334', 0.06) };
+     default:
+       return { top: M.oak, edge: M.oakDark, legs: ramp('#e9e8e4', 0.05), ped: ramp('#e6e4de', 0.05) };
+@@ -160,7 +162,14 @@ export function desk(variant: string | undefined, seed: number): BufFurniture {
+   const s = floorSheet(2, 1, 20);
+   const m = deskMats(variant);
+   deskBody(s, m, seed, false);
+-  const scr = deskTop(s, seed, itemTone(variant));
++  const scr = variant === 'mixing'
++    ? { screen: monitorFront(s.buf, 7, -17, 18, 11), screen2: undefined }
++    : deskTop(s, seed, itemTone(variant));
++  if (variant === 'mixing') {
++    monitorSpeaker(s.buf, 1, -10);
++    monitorSpeaker(s.buf, 26, -10);
++    mixingControls(s.buf);
++  }
+   s.buf.outline();
+   deskShadow(s.buf);
+   s.rects = { screen: rectAt(s, scr.screen.x, scr.screen.y, scr.screen.w, scr.screen.h) };
+@@ -179,7 +188,12 @@ export function deskBack(variant: string | undefined, seed: number): BufFurnitur
+   const tone = itemTone(variant);
+   // Verso em plástico claro; na mesa escura (nogueira), cinza médio para não brilhar demais.
+   const plastic = variant === 'dark' ? 'mid' : 'light';
+-  if (v === 1) {
++  if (variant === 'mixing') {
++    monitorBack(b, 8, -7, 16, 10, 'mid');
++    monitorSpeaker(b, 1, -9);
++    monitorSpeaker(b, 26, -9);
++    mixingControls(b);
++  } else if (v === 1) {
+     monitorBack(b, 2, -7, 15, 10, plastic);
+     monitorBack(b, 17, -6, 13, 9, plastic);
+   } else {
+@@ -652,7 +666,7 @@ export function glassPartition(variant: string | undefined): BufFurniture {
+ 
+ // ------------------------------------------------------------------ reunião e apoio
+ 
+-export function meetingTable(seed: number): BufFurniture {
++export function meetingTable(seed: number, proofs = false): BufFurniture {
+   const s = floorSheet(3, 2, 10);
+   const b = s.buf;
+   const m = M.white;
+@@ -692,9 +706,14 @@ export function meetingTable(seed: number): BufFurniture {
+   };
+   laptop(6, -3, 'down');
+   laptop(32, 13, 'up');
+-  if (seed % 2 === 0) laptop(34, -3, 'down');
+-  else papers(b, 34, -1, 7, 5);
+-  papers(b, 8, 14, 6, 4);
++  if (proofs) {
++    newsprint(b, 34, -2, 9, 11);
++    newsprint(b, 7, 10, 9, 10);
++  } else {
++    if (seed % 2 === 0) laptop(34, -3, 'down');
++    else papers(b, 34, -1, 7, 5);
++    papers(b, 8, 14, 6, 4);
++  }
+   // Copos de água / canecas.
+   mug(b, 18, 14, pick(r, MUG_COLORS));
+   b.rect(29, -1, 2, 3, 'rgba(190,225,245,0.9)');
+diff --git a/client/src/art/furniture/studio.ts b/client/src/art/furniture/studio.ts
+new file mode 100644
+index 0000000..1bf7df7
+--- /dev/null
++++ b/client/src/art/furniture/studio.ts
+@@ -0,0 +1,84 @@
++import type { PixelBuf } from '../core/pixbuf';
++import { floorSheet, type BufFurniture } from '../core/sprite';
++import { contact } from './kit';
++
++export function studioKeys(): BufFurniture {
++  const s = floorSheet(2, 1, 10);
++  const b = s.buf;
++  // Folding stand below a full-width keyboard.
++  b.line(6, 4, 25, 14, '#252d36');
++  b.line(25, 4, 6, 14, '#252d36');
++  b.line(7, 4, 25, 13, '#71838a');
++  b.line(24, 4, 6, 13, '#71838a');
++  b.hline(3, 9, 14, '#24272b');
++  b.hline(23, 29, 14, '#24272b');
++  b.rect(0, -8, 32, 14, '#24282d');
++  b.rect(0, -8, 32, 2, '#735048');
++  b.rect(2, -5, 28, 3, '#383e45');
++  b.rect(4, -5, 5, 2, '#6bbfb7');
++  for (const x of [11, 14, 17, 20, 23, 26]) b.set(x, -4, '#caa361');
++  for (let key = 0; key < 14; key++) {
++    const x = 2 + key * 2;
++    b.vline(x, -1, 4, '#f1e5ce');
++    if (key % 7 !== 2 && key % 7 !== 6) b.vline(x + 1, -1, 2, '#111821');
++  }
++  b.outline();
++  contact(b, 2, 13, 28, 4, 0.22);
++  return { base: s };
++}
++
++export function studioRack(): BufFurniture {
++  const s = floorSheet(1, 1, 18);
++  const b = s.buf;
++  b.rect(1, -15, 14, 27, '#594239');
++  b.rect(2, -13, 12, 23, '#1b232c');
++  b.hline(2, 13, -15, '#986d56');
++  for (let row = 0; row < 4; row++) {
++    const y = -12 + row * 5;
++    b.rect(3, y, 10, 4, row === 1 ? '#696b73' : '#3b474d');
++    b.set(4, y + 1, '#8cddd2');
++    b.set(6, y + 1, '#e6bb77');
++    b.hline(8, 11, y + 2, '#9aa8aa');
++    b.set(12, y + 2, '#c97a59');
++  }
++  b.rect(3, 11, 2, 4, '#2a2225');
++  b.rect(11, 11, 2, 4, '#2a2225');
++  b.outline();
++  contact(b, 0, 13, 16, 4, 0.22);
++  return { base: s };
++}
++
++export function studioMic(): BufFurniture {
++  const s = floorSheet(1, 1, 23);
++  const b = s.buf;
++  b.ellipse(7, 13, 5, 2, '#303d42');
++  b.hline(5, 8, 12, '#647076');
++  b.vline(7, -12, 12, '#515b61');
++  b.line(7, -12, 12, -17, '#59666e');
++  b.line(7, -11, 12, -16, '#788b91');
++  b.rect(10, -21, 4, 6, '#282f34');
++  b.ellipse(12, -20, 2.5, 2.5, '#bcc0b0');
++  b.hline(10, 13, -19, '#6b797b');
++  b.line(7, 13, 12, 14, '#111822');
++  b.outline();
++  return { base: s };
++}
++
++export function mixingControls(b: PixelBuf): void {
++  b.rect(7, -2, 18, 7, '#343d46');
++  b.hline(7, 24, -2, '#687478');
++  for (let channel = 0; channel < 6; channel++) {
++    const x = 8 + channel * 3;
++    b.set(x, -1, channel < 3 ? '#7ac6c0' : '#dfa359');
++    b.vline(x + 1, 0, 3, '#151c23');
++    b.hline(x, x + 1, 1 + channel % 3, '#e8e2c9');
++  }
++}
++
++export function monitorSpeaker(b: PixelBuf, x: number, y: number): void {
++  b.rect(x, y, 5, 10, '#20282d');
++  b.hline(x, x + 4, y, '#627578');
++  b.set(x + 2, y + 2, '#b0bfb6');
++  b.ellipse(x + 2.5, y + 6, 1.5, 1.5, '#7a9094');
++  b.set(x + 2, y + 6, '#26323a');
++}
+diff --git a/client/src/art/furniture/wall.ts b/client/src/art/furniture/wall.ts
+index 99cfda6..7142b85 100644
+--- a/client/src/art/furniture/wall.ts
++++ b/client/src/art/furniture/wall.ts
+@@ -2,7 +2,7 @@
+ // y = 0 na linha do rodapé; a face da parede vai de y = -32 (topo, com a tampa até -28) a 0.
+ import { ramp, shade } from '../core/color';
+ import { rectAt, wallSheet, type BufFurniture } from '../core/sprite';
+-import { ACCENTS, M, book, foliage, glass, mug, pick, pot, rngOf, smallSucculent } from './kit';
++import { ACCENTS, M, book, foliage, glass, mug, newsprint, pick, pot, rngOf, smallSucculent } from './kit';
+ 
+ /** Sombra suave projetada na parede (abaixo/direita do objeto). */
+ function wallShadow(b: import('../core/pixbuf').PixelBuf, x: number, y: number, w: number, h: number): void {
+@@ -10,10 +10,10 @@ function wallShadow(b: import('../core/pixbuf').PixelBuf, x: number, y: number,
+   for (let xx = x + 1; xx <= x + w; xx++) b.under(xx, y + h, 'rgba(30,34,52,0.16)');
+ }
+ 
+-export function whiteboard(): BufFurniture {
++export function whiteboard(assignment = false): BufFurniture {
+   const s = wallSheet(3);
+   const b = s.buf;
+-  const frame = ramp('#c3cad4', 0.06);
++  const frame = ramp(assignment ? '#755044' : '#c3cad4', 0.06);
+   const x = 2;
+   const y = -27;
+   const w = 44;
+@@ -23,7 +23,11 @@ export function whiteboard(): BufFurniture {
+   b.vline(x, y, y + h - 1, frame.lt);
+   b.vline(x + w - 1, y, y + h - 1, frame.dk);
+   b.hline(x, x + w - 1, y + h - 1, frame.dk);
+-  b.rect(x + 1, y + 1, w - 2, h - 2, '#fbfcfd');
++  b.rect(x + 1, y + 1, w - 2, h - 2, assignment ? '#f6e9cf' : '#fbfcfd');
++  if (assignment) {
++    b.hline(x + 2, x + w - 3, y + 3, '#843844');
++    for (const col of [8, 22, 36]) b.rect(col, y + 5, 5, 2, '#ba925a');
++  }
+   // Reflexo sutil.
+   b.line(x + 30, y + 1, x + 24, y + h - 2, 'rgba(210,225,240,0.5)');
+   b.line(x + 33, y + 1, x + 27, y + h - 2, 'rgba(210,225,240,0.35)');
+@@ -108,6 +112,75 @@ export function poster(variant: string | undefined): BufFurniture {
+   const iw = w - 2;
+   const ih = h - 2;
+   switch (variant ?? 'code') {
++    case 'electric-guitar':
++    case 'bass-guitar': {
++      // A wall hanger and a slim instrument in front of the mount.
++      const bass = variant === 'bass-guitar';
++      b.rect(x, y, w, h + 4, '#493d3d');
++      b.rect(ix, iy, iw, ih + 2, '#645052');
++      b.rect(x + 5, y + 1, 4, 2, '#261f28');
++      const body = bass ? '#45928a' : '#c97b42';
++      b.rect(x + 5, y + 2, 2, 10, '#c4a275');
++      b.rect(x + 5, y + 1, 3, 3, '#e0c29c');
++      b.ellipse(x + 6, y + 14, 4, 4, body);
++      b.rect(x + 4, y + 11, 5, 2, body);
++      b.vline(x + 6, y + 4, y + 15, '#fff2c9');
++      b.hline(x + 4, x + 8, y + 14, '#32292b');
++      b.set(x + 8, y + 16, '#f3d0a5');
++      break;
++    }
++    case 'acoustic-panel': {
++      b.rect(x, y, w, h + 4, '#392d3a');
++      for (const px of [2, 4, 6, 8]) {
++        b.vline(ix + px - 1, iy + 1, iy + 16, '#67787c');
++        b.vline(ix + px, iy + 1, iy + 16, '#44575d');
++      }
++      break;
++    }
++    case 'tron': {
++      b.rect(ix, iy, iw, ih, '#101b41');
++      b.ellipse(ix + 5, iy + 4, 3, 3, '#285883');
++      b.hline(ix + 3, ix + 7, iy + 1, '#76faff');
++      b.vline(ix + 2, iy + 2, iy + 6, '#44dff1');
++      b.vline(ix + 8, iy + 2, iy + 6, '#44dff1');
++      b.hline(ix + 3, ix + 7, iy + 7, '#76faff');
++      b.hline(ix, ix + 9, iy + 9, '#355e98');
++      b.line(ix + 4, iy + 8, ix + 1, iy + 10, '#37c6e6');
++      b.line(ix + 6, iy + 8, ix + 9, iy + 10, '#37c6e6');
++      const title = ['1110110111', '0101101101', '0101011101'];
++      title.forEach((row, dy) => [...row].forEach((pixel, dx) => {
++        if (pixel === '1') b.set(ix + dx, iy + 11 + dy, '#b4ffff');
++      }));
++      break;
++    }
++    case 'arcade-flyer': {
++      b.rect(ix, iy, iw, ih, '#272745');
++      b.ellipse(ix + 4, iy + 5, 3, 2, '#61ded5');
++      b.hline(ix + 1, ix + 8, iy + 7, '#bceeef');
++      b.hline(ix + 2, ix + 7, iy + 10, '#f689d9');
++      b.hline(ix + 3, ix + 6, iy + 12, '#e6b975');
++      break;
++    }
++    case 'block-map': {
++      b.rect(ix, iy, iw, ih, '#ded3ac');
++      b.rect(ix + 1, iy + 1, 4, 4, '#7c9769');
++      b.rect(ix + 4, iy + 3, 4, 4, '#a6b176');
++      b.rect(ix + 2, iy + 6, 6, 5, '#a2906e');
++      b.line(ix + 1, iy + 4, ix + 5, iy + 10, '#6da199');
++      b.set(ix + 6, iy + 3, '#fcf6dc');
++      break;
++    }
++    case 'block-tools': {
++      b.rect(ix, iy, iw, ih, '#625643');
++      b.line(ix + 2, iy + 11, ix + 6, iy + 4, '#c49970');
++      b.rect(ix + 4, iy + 3, 5, 2, '#bcd3cb');
++      b.set(ix + 3, iy + 5, '#9baaa8');
++      break;
++    }
++    case 'front-page': {
++      newsprint(b, ix, iy, iw, ih);
++      break;
++    }
+     case 'coffee': {
+       b.rect(ix, iy, iw, ih, '#f2d7b0');
+       b.rect(ix, iy + ih - 4, iw, 4, '#c98a52');
+@@ -323,20 +396,27 @@ export function doorFrame(): BufFurniture {
+   return { base: s };
+ }
+ 
+-export function sign(): BufFurniture {
+-  const s = wallSheet(3);
++export function sign(variant?: string): BufFurniture {
++  const wide = variant === 'masthead' || variant === 'studio' || variant === 'arcade' || variant === 'workshop';
++  const studio = variant === 'studio';
++  const s = wallSheet(wide ? 5 : 3);
+   const b = s.buf;
+   const x = 3;
+   const y = -28;
+-  const w = 42;
+-  const h = 11;
+-  const fr = ramp('#3a4256', 0.07);
++  const w = wide ? 74 : 42;
++  const h = wide ? 24 : 11;
++  const fr = ramp(studio ? '#324249' : variant === 'arcade' ? '#443666' : variant === 'workshop' ? '#6d563f' : wide ? '#66313b' : '#3a4256', 0.07);
+   b.rect(x, y, w, h, fr.base);
+   b.hline(x, x + w - 1, y, fr.lt);
+   b.hline(x, x + w - 1, y + h - 1, fr.dd);
+   b.rect(x + 1, y + 1, w - 2, h - 2, '#f7f3e8');
+   b.hline(x + 1, x + w - 2, y + 1, '#ffffff');
+   b.hline(x + 1, x + w - 2, y + h - 2, '#e6e0cf');
++  if (wide) {
++    const accent = studio || variant === 'arcade' ? '#397f7a' : variant === 'workshop' ? '#6e8052' : '#873e47';
++    b.hline(x + 4, x + w - 5, y + 4, accent);
++    b.hline(x + 4, x + w - 5, y + h - 5, accent);
++  }
+   // Parafusos.
+   b.set(x + 2, y + 2, '#b9c0ca');
+   b.set(x + w - 3, y + 2, '#b9c0ca');
+@@ -344,7 +424,7 @@ export function sign(): BufFurniture {
+   b.set(x + w - 3, y + h - 3, '#b9c0ca');
+   b.outline();
+   wallShadow(b, x - 1, y - 1, w + 2, h + 2);
+-  s.rects = { sign: rectAt(s, x + 4, y + 2, w - 8, h - 4) };
++  s.rects = { sign: wide ? rectAt(s, x + 4, y + 5, w - 8, h - 9) : rectAt(s, x + 4, y + 2, w - 8, h - 4) };
+   return { base: s };
+ }
+ 
+diff --git a/client/src/art/furniture/workshop.ts b/client/src/art/furniture/workshop.ts
+new file mode 100644
+index 0000000..1cf541f
+--- /dev/null
++++ b/client/src/art/furniture/workshop.ts
+@@ -0,0 +1,82 @@
++import type { PixelBuf } from '../core/pixbuf';
++import { floorSheet, type BufFurniture } from '../core/sprite';
++import { contact } from './kit';
++
++// Original block shapes and materials for the Workshop workshop.
++function block(b: PixelBuf, x: number, y: number, top: string, front: string, side: string): void {
++  for (let row = 0; row < 5; row++) {
++    b.hline(x + 4 - row, x + 14 - row, y + row, top);
++  }
++  b.rect(x, y + 5, 11, 8, front);
++  for (let dx = 0; dx < 4; dx++) b.vline(x + 11 + dx, y + 4 - dx, y + 12 - dx, side);
++  b.hline(x, x + 10, y + 5, side);
++}
++
++export function blockBench(): BufFurniture {
++  const s = floorSheet(2, 1, 16);
++  const b = s.buf;
++  b.rect(1, 4, 3, 11, '#5a3a30');
++  b.rect(28, 4, 3, 11, '#50362a');
++  b.rect(0, -6, 32, 12, '#a37148');
++  b.rect(0, 5, 32, 3, '#68452e');
++  b.hline(0, 31, -6, '#d29f6a');
++  // A marked-out building surface, with two samples inlaid on it.
++  b.rect(2, -4, 17, 9, '#4c554b');
++  for (const x of [3, 8, 13]) {
++    for (const y of [-3, 1]) b.rect(x, y, 4, 3, '#78836c');
++  }
++  b.rect(8, -3, 4, 3, '#d8a86f');
++  b.rect(13, 1, 4, 3, '#9fc2ad');
++  block(b, 19, -12, '#ccaf82', '#9e7754', '#694539');
++  b.outline();
++  contact(b, 0, 13, 32, 4, 0.2);
++  return { base: s };
++}
++
++export function blockPlanter(): BufFurniture {
++  const s = floorSheet(1, 1, 16);
++  const b = s.buf;
++  block(b, 1, 1, '#a88b69', '#795744', '#513d3a');
++  block(b, 1, -6, '#a0a871', '#68785a', '#414e49');
++  b.rect(5, -7, 4, 5, '#648d6c');
++  b.rect(7, -10, 5, 4, '#93ae76');
++  b.set(7, -10, '#ccd6a0');
++  b.rect(3, -8, 3, 3, '#88ab73');
++  b.outline();
++  contact(b, 0, 12, 16, 4, 0.22);
++  return { base: s };
++}
++
++export function blockKiln(): BufFurniture {
++  const s = floorSheet(1, 1, 12);
++  const b = s.buf;
++  block(b, 1, -8, '#a09b8f', '#5d6160', '#3e4948');
++  b.rect(1, -1, 11, 15, '#686d65');
++  b.hline(1, 11, 5, '#454d4c');
++  b.rect(3, 0, 7, 8, '#343d3f');
++  b.rect(4, 5, 5, 2, '#c68256');
++  b.rect(5, 3, 3, 3, '#e8b06c');
++  b.set(6, 2, '#f1c990');
++  b.hline(2, 10, 10, '#8c9182');
++  b.hline(2, 10, 13, '#404849');
++  b.outline();
++  contact(b, 0, 12, 16, 4, 0.24);
++  return { base: s };
++}
++
++
++export function blockModelTable(): BufFurniture {
++  const s = floorSheet(2, 1, 13);
++  const b = s.buf;
++  b.rect(2, 7, 2, 8, '#614436');
++  b.rect(28, 7, 2, 8, '#614436');
++  b.rect(0, 1, 32, 8, '#ab8055');
++  b.hline(0, 31, 8, '#6a4d37');
++  block(b, 3, -9, '#a6b979', '#748258', '#535f4e');
++  block(b, 16, -7, '#b3a08b', '#807c72', '#5e615d');
++  b.rect(8, -8, 3, 3, '#a9c292');
++  b.set(8, -8, '#cee1ae');
++  b.outline();
++  contact(b, 0, 14, 32, 3, 0.22);
++  return { base: s };
++}
+diff --git a/client/src/art/surfaces/floor.ts b/client/src/art/surfaces/floor.ts
+index 1482800..bb184da 100644
+--- a/client/src/art/surfaces/floor.ts
++++ b/client/src/art/surfaces/floor.ts
+@@ -104,8 +104,8 @@ function paintTile(b: PixelBuf, kind: FloorKind, tx: number, ty: number, o: Floo
+       break;
+     }
+     case 'tile_check': {
+-      const a = '#f2ede4';
+-      const c = '#d2d8de';
++      const a = o.tint ?? '#f2ede4';
++      const c = o.tint2 ?? '#d2d8de';
+       for (let qy = 0; qy < 2; qy++) {
+         for (let qx = 0; qx < 2; qx++) {
+           const col = (qx + qy + tx + ty) % 2 ? c : a;
+diff --git a/client/src/art/theme.ts b/client/src/art/theme.ts
+index 81ccaa0..27b0ed4 100644
+--- a/client/src/art/theme.ts
++++ b/client/src/art/theme.ts
+@@ -15,6 +15,65 @@ const THEMES: readonly RoomTheme[] = [
+   { carpet: '#d1c5b8', carpet2: '#c5b8aa', wall: { base: '#f4efe8', trim: '#8a6a52', pattern: 'wood_panel' }, accent: '#c9713f', deskVariant: 'dark', chairVariant: 'gray' },
+ ];
+ 
++const NEWSROOM: RoomTheme = {
++  newsroom: true,
++  carpet: '#7b3942',
++  carpet2: '#b38770',
++  wall: { base: '#f3e5cc', trim: '#733e44', pattern: 'wood_panel' },
++  accent: '#853e45',
++  deskVariant: 'dark',
++  chairVariant: 'red',
++};
++
++const STUDIO: RoomTheme = {
++  studio: true,
++  carpet: '#3f6768',
++  carpet2: '#51434c',
++  wall: { base: '#d7c2a3', trim: '#554454', pattern: 'wood_panel' },
++  accent: '#78b6b0',
++  deskVariant: 'mixing',
++  chairVariant: 'black',
++};
++
++const ARCADE: RoomTheme = {
++  arcade: true,
++  carpet: '#594477',
++  carpet2: '#4f6988',
++  wall: { base: '#625478', trim: '#ad71b7', pattern: 'stripes' },
++  accent: '#65d6d0',
++  deskVariant: 'dark',
++  chairVariant: 'blue',
++};
++
++const WORKSHOP: RoomTheme = {
++  workshop: true,
++  carpet: '#818b60',
++  carpet2: '#a08a63',
++  wall: { base: '#aaa38a', trim: '#676f50', pattern: 'brick' },
++  accent: '#a9bc82',
++  deskVariant: 'wood',
++  chairVariant: 'green',
++};
++
++const PLATFORM: RoomTheme = {
++  infrastructure: true,
++  carpet: '#526980',
++  carpet2: '#748494',
++  wall: { base: '#bdcbd7', trim: '#48637a', pattern: 'tiles' },
++  accent: '#51d7e0',
++  deskVariant: 'dark',
++  chairVariant: 'blue',
++};
++
++export function configuredRoomTheme(roomId: string): RoomTheme | undefined {
++  if (roomId === '/example/rooms/publishing') return { ...NEWSROOM, wall: { ...NEWSROOM.wall } };
++  if (roomId === '/example/rooms/studio') return { ...STUDIO, wall: { ...STUDIO.wall } };
++  if (roomId === '/example/rooms/Arcade') return { ...ARCADE, wall: { ...ARCADE.wall } };
++  if (roomId === '/example/rooms/workshop') return { ...WORKSHOP, wall: { ...WORKSHOP.wall } };
++  if (roomId === '/example/rooms/example-platform') return { ...PLATFORM, wall: { ...PLATFORM.wall } };
++  return undefined;
++}
++
+ export const THEME_COUNT = THEMES.length;
+ 
+ export function roomTheme(seed: number): RoomTheme {

@@ -14,6 +14,8 @@ This is the Websites tab. I paired the daily cells with a sparkline so a busy da
 
 [See the geographic view →](security.md)
 
+**Source code** · [Visit trends](../web/telemetry.js#L1520) · [Metric queries](../backend/telemetry.py#L99)
+
 ---
 
 [← Network](network.md) · [All screens](../README.md#walk-through-the-dashboard) · [Storage →](storage.md)

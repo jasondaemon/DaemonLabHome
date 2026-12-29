@@ -14,6 +14,8 @@ The portal checks the revision before saving an edit, so a stale browser cannot 
 
 [See what’s playing on Plex →](media.md)
 
+**Source code** · [Bookmark editor](../web/editor.js) · [Revision checks](../backend/bookmarks.py#L57)
+
 ---
 
 [← Overview](overview.md) · [All screens](../README.md#walk-through-the-dashboard) · [Hosts →](hosts.md)

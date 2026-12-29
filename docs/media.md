@@ -14,6 +14,8 @@ The live panel pairs player details with library counts and a release calendar. 
 
 [Check connection quality →](network.md)
 
+**Source code** · [Playback panel](../web/media.js#L52) · [Media sessions](../backend/media.py#L99)
+
 ---
 
 [← Hosts](hosts.md) · [All screens](../README.md#walk-through-the-dashboard) · [Development →](dev.md)

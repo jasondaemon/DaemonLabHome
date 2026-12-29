@@ -14,6 +14,8 @@ The map uses approximate locations and aggregated counts. Several layers can des
 
 [See visits grouped by website →](operations.md)
 
+**Source code** · [Map layers](../web/telemetry.js#L466) · [Location groups](../backend/telemetry.py#L594)
+
 ---
 
 [← Updates](updates.md) · [All screens](../README.md#walk-through-the-dashboard) · [Network →](network.md)

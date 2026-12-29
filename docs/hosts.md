@@ -14,6 +14,8 @@ Current readiness and recent restarts answer different questions. The host view 
 
 [Compare local and shared storage →](storage.md)
 
+**Source code** · [Node rows](../web/telemetry.js#L1277) · [Host readings](../backend/server.py#L152)
+
 ---
 
 [← Services](services.md) · [All screens](../README.md#walk-through-the-dashboard) · [Media →](media.md)

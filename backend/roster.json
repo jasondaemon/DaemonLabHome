@@ -1,0 +1,74 @@
+{
+  "infra": {
+    "name": "Ada",
+    "alias": "Information Technology",
+    "role": "Engineer",
+    "url": "http://desk-1.example-office.svc:8787/status"
+  },
+  "leo": {
+    "name": "Leo",
+    "alias": "Information Technology",
+    "role": "Engineer",
+    "url": "http://desk-2.example-office.svc:8787/status"
+  },
+  "rae": {
+    "name": "Rae",
+    "alias": "Workshop",
+    "role": "Engineer",
+    "url": "http://desk-3.example-office.svc:8787/status"
+  },
+  "sam": {
+    "name": "Sam",
+    "alias": "Arcade",
+    "role": "Engineer",
+    "url": "http://desk-4.example-office.svc:8787/status"
+  },
+  "kiosk": {
+    "name": "Kit",
+    "alias": "Arcade",
+    "role": "Engineer",
+    "url": "http://desk-5.example-office.svc:8787/status"
+  },
+  "kai": {
+    "name": "Kai",
+    "alias": "Static Websites",
+    "role": "Engineer",
+    "url": "http://desk-6.example-office.svc:8787/status"
+  },
+  "alex": {
+    "name": "Alex",
+    "alias": "Studio",
+    "role": "Engineer",
+    "url": "http://desk-7.example-office.svc:8787/status"
+  },
+  "jo": {
+    "name": "Jo",
+    "alias": "Collections",
+    "role": "Engineer",
+    "url": "http://desk-8.example-office.svc:8787/status"
+  },
+  "max": {
+    "name": "Max",
+    "alias": "Collections",
+    "role": "Engineer",
+    "url": "http://desk-9.example-office.svc:8787/status"
+  },
+  "ari": {
+    "name": "Ari",
+    "alias": "Publishing",
+    "role": "Engineer",
+    "url": "http://desk-10.example-office.svc:8787/status"
+  },
+  "sky": {
+    "name": "Sky",
+    "alias": "Publishing",
+    "role": "Engineer",
+    "url": "http://desk-11.example-office.svc:8787/status"
+  },
+  "ash": {
+    "name": "Ash",
+    "alias": "Publishing",
+    "role": "Engineer",
+    "url": "http://desk-12.example-office.svc:8787/status"
+  }
+}

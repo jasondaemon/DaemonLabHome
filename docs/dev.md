@@ -14,6 +14,8 @@ A scheduled collector takes a snapshot instead of asking both providers on every
 
 [Compare seven days of site visits →](operations.md)
 
+**Source code** · [Repository chart](../web/telemetry.js#L1939) · [Commit collector](../backend/development.py#L40)
+
 ---
 
 [← Media](media.md) · [All screens](../README.md#walk-through-the-dashboard) · [Office →](office.md)

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#10151b" />
+    <title>Home · DaemonLab</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script defer src="/media.js"></script>
+    <link rel="stylesheet" href="/office.css" />
+    <script defer src="/lab.js"></script>
+    <script defer src="/executive.js"></script>
+    <script defer src="/classic.js"></script>
+    <script defer src="/monitor.js"></script>
+    <script defer src="/visitors.js"></script>
+    <script defer src="/floor.js"></script>
+    <script defer src="/office.js"></script>
+    <link rel="stylesheet" href="/telemetry.css" />
+    <script defer src="/telemetry.js"></script>
+    <script defer src="/suncalc.js"></script>
+    <script defer src="/weather.js"></script>
+    <script defer src="/app.js"></script>
+    <script defer src="/editor.js"></script>
+  </head>
+  <body>
+    <aside>
+      <a class="brand" href="#overview"
+        ><svg width="36" height="34" viewBox="0 0 36 34" aria-hidden="true">
+          <circle cx="24" cy="10" r="8" fill="#ffab64" />
+          <path d="M1 28 14 7l5 8 3-4 13 17Z" fill="#14151c" stroke="#14151c" stroke-width="4" />
+          <path
+            d="M1 28 14 7l13 21m-17 0 12-17 13 17"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3"
+          /></svg
+        >Daemon<span>Lab</span></a
+      >
+      <select aria-label="Navigate" id="jump"></select>
+      <nav></nav>
+      <footer><span>HOME LAB</span><br />example.org</footer>
+    </aside>
+    <main>
+      <header>
+        <h1>Overview</h1>
+        <div id="tools">
+          <button id="account">Sign in</button
+          ><button id="search" title="Search bookmarks and projects">Search <kbd>/</kbd></button
+          ><button id="refresh">↻ Refresh</button>
+        </div>
+      </header>
+      <div id="notice" role="status"></div>
+      <section id="page"></section>
+    </main>
+    <dialog id="deskInfo" aria-labelledby="deskName"></dialog>
+    <dialog id="quick">
+      <div class="bar"><strong>Quick launch</strong><button id="close">Close</button></div>
+      <input id="lookup" placeholder="Find a service, project or page…" aria-label="Quick launch" />
+      <div id="results"></div>
+    </dialog>
+    <dialog id="review" aria-labelledby="reviewName"></dialog>
+    <dialog id="editor" aria-labelledby="editorTitle">
+      <form id="bookmarkForm">
+        <div class="bar">
+          <h2 id="editorTitle">Add bookmark</h2>
+          <button type="button" id="cancelEdit">Cancel</button>
+        </div>
+        <p class="sub">Shared with everyone on the home network and VPN.</p>
+        <div class="fields">
+          <label
+            >Name<input id="bmName" required maxlength="90" autocomplete="off" placeholder="Plex"
+          /></label>
+          <label
+            >Category<input
+              id="bmCategory"
+              list="categories"
+              required
+              maxlength="70"
+              autocomplete="off"
+              placeholder="Choose or type a category"
+          /></label>
+          <datalist id="categories"></datalist>
+        </div>
+        <label
+          >Address<input
+            id="bmUrl"
+            required
+            maxlength="2048"
+            placeholder="https://…"
+            spellcheck="false"
+            autocomplete="off"
+        /></label>
+        <div class="bar pick"><strong>Icon</strong><span id="chosen"></span></div>
+        <input
+          id="iconSearch"
+          type="search"
+          placeholder="Search icons by name, e.g. server"
+          aria-label="Search icons"
+          autocomplete="off"
+        />
+        <div id="choices" aria-label="Icon library"></div>
+        <div class="bar">
+          <small id="iconCount"></small><button type="button" id="moreIcons">Show more</button>
+        </div>
+        <p id="editError" class="bad" role="alert"></p>
+        <div class="bar">
+          <button type="button" id="removeBookmark" class="bad">Remove</button
+          ><button type="submit" id="saveBookmark">Save bookmark</button>
+        </div>
+      </form>
+    </dialog>
+    <dialog id="forecast" aria-labelledby="wxTitle"></dialog>
+  </body>
+</html>

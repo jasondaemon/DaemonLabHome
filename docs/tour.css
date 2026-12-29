@@ -27,3 +27,6 @@ p{color:#c9cbd5;margin:.7em 0 1em}
 .buttons #next{background:var(--orange);color:#25190e}
 @media(max-width:1050px){main{display:flex;flex-direction:column;align-items:stretch;margin-top:22px}article{max-width:720px;margin:auto;width:100%}h1{margin-bottom:.5em}}
 @media(max-width:660px){.label{display:none}header{height:64px;gap:6px}select{max-width:52%;font-size:14px;padding:8px}.brand{font-size:18px}.brand svg{width:26px;margin-right:5px}figcaption{font-size:12px}figcaption a{white-space:nowrap}body{width:93%}article{margin-top:10px}}
+#sources{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:20px;font-size:14px}
+#sources span{width:100%;font-size:13px;color:#b2b5c1}
+#sources a{color:#91e4d3}
